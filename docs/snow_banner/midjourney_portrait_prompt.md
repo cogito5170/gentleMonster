@@ -55,6 +55,8 @@ square photo for an app icon, upper body portrait of a young Korean woman in her
 
 원본을 Editor 에 올리고 Retexture 로:
 
+> 한국어 (확인용): 저해상도 사진, 심하게 픽셀이 깨짐, 각진 JPEG 압축 깨짐, 살짝 흐림, 디지털 노이즈, 칙칙하고 바랜 색, 오래된 휴대폰 카메라 화질
+
 ```
 low resolution photo, heavily pixelated, blocky jpeg compression artifacts, soft blur, digital noise, dull washed out colors, old phone camera quality --style raw --stylize 0
 ```
@@ -62,6 +64,8 @@ low resolution photo, heavily pixelated, blocky jpeg compression artifacts, soft
 ### B. Imagine + Image Prompt (얼굴이 바뀔 수 있음)
 
 원본 → Image Prompt 칸. `--ar` 은 원본과 같게.
+
+> 한국어 (확인용): 긴 흑발 웨이브의 젊은 한국인 여성, 아이보리 오프숄더 니트, 한 손을 볼에 괴고 카메라를 바라봄, 흰 배경, 원본과 같은 포즈와 구도, 저해상도 사진, 심하게 픽셀이 깨짐, 각진 JPEG 압축 깨짐, 살짝 흐림, 디지털 노이즈, 칙칙하고 바랜 색, 오래된 휴대폰 카메라 화질 / 제외: 보정, 선명한 디테일
 
 ```
 low resolution photo of a young Korean woman with long black wavy hair, ivory off shoulder knit top, one hand resting on her cheek, looking into the camera, white background, same pose and framing, heavily pixelated, blocky jpeg compression artifacts, soft blur, digital noise, dull washed out colors, old phone camera quality --iw 3 --ar 1:1 --style raw --stylize 0 --no retouching, sharp details
