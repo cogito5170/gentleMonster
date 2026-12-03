@@ -46,3 +46,30 @@ square photo for an app icon, upper body portrait of a young Korean woman in her
 - SNOW 톤에 맞추기: 참고 아이콘 하나를 Style Reference 칸에 넣고 맨 뒤에 `--sw 150` 을 더한다. Image Prompt 칸에는 넣지 않는다 (그 모델 얼굴이 섞인다).
 - 너무 그림 같으면 `--stylize 50`, 너무 밋밋하면 `--stylize 200`.
 - 얼굴이 흐리거나 많이 다듬어진 느낌이면 `--no illustration, doll face` 를 `--no` 뒤에 쉼표로 더한다.
+
+## 고화질 모드 — 화질이 깨진 판 (전 · 후 대비용)
+
+원본: 미드저니로 만든 아이보리 오프숄더 니트 상반신 (손을 볼에). 아이콘은 피부 톤처럼 세로 반 나눔: 왼쪽 깨진 판 · 오른쪽 원본.
+
+### A. Editor → Retexture (원본 구도 유지, 권장)
+
+원본을 Editor 에 올리고 Retexture 로:
+
+```
+low resolution photo, heavily pixelated, blocky jpeg compression artifacts, soft blur, digital noise, dull washed out colors, old phone camera quality --style raw --stylize 0
+```
+
+### B. Imagine + Image Prompt (얼굴이 바뀔 수 있음)
+
+원본 → Image Prompt 칸. `--ar` 은 원본과 같게.
+
+```
+low resolution photo of a young Korean woman with long black wavy hair, ivory off shoulder knit top, one hand resting on her cheek, looking into the camera, white background, same pose and framing, heavily pixelated, blocky jpeg compression artifacts, soft blur, digital noise, dull washed out colors, old phone camera quality --iw 3 --ar 1:1 --style raw --stylize 0 --no retouching, sharp details
+```
+
+### C. 포토샵 (얼굴 · 구도가 똑같음, 가장 확실)
+
+1. 원본 복제 → Image Size 15% (Nearest Neighbor) → 다시 원래 크기 (Bilinear)
+2. Filter › Noise › Add Noise 3–5%, Hue/Saturation 채도 −20
+3. JPEG 품질 3–5 로 저장 후 다시 열기 (블록 깨짐)
+4. 왼쪽 반 = 깨진 판, 오른쪽 반 = 원본, 가운데 흰 선 2px
