@@ -77,3 +77,16 @@ low resolution photo of a young Korean woman with long black wavy hair, ivory of
 2. Filter › Noise › Add Noise 3–5%, Hue/Saturation 채도 −20
 3. JPEG 품질 3–5 로 저장 후 다시 열기 (블록 깨짐)
 4. 왼쪽 반 = 깨진 판, 오른쪽 반 = 원본, 가운데 흰 선 2px
+
+## 원터치 체형보정 — 사진 아이콘
+
+기존 픽토그램 (분홍 원피스 + 양옆에서 조이는 파란 화살표) 의 뜻을 사진으로: 분홍 원피스를 입은 여성, 허리선이 보이는 무릎 위 구도.
+화살표는 넣지 않는다 (사진 · 픽토그램이 섞이는 것이 원래 문제). 첨부는 선택: 연말 인생 프사 아이콘 → Style Reference 칸 + `--sw 150`. Image Prompt 칸은 비운다.
+
+> 한국어 (확인용): 앱 아이콘용 정사각형 사진, 20대 초반 한국인 여성의 무릎 위 인물 사진, 맑고 윤기 있는 피부와 자연스러운 한국식 뷰티 메이크업, 긴 흑발 생머리, 몸에 맞는 분홍 민소매 미니 원피스 (아래로 퍼지는 치마), 똑바로 서서 두 손을 허리에 가볍게 올림, 균형 잡힌 자연스러운 몸매, 카메라를 보며 옅은 미소, 중앙 구도, 새하얀 배경, 밝고 부드러운 뷰티 조명, 사실적인 사진 / 제외: 글자, 로고, 워터마크, 화살표, 지나치게 마른 몸
+
+```
+square photo for an app icon, knee up portrait of a young Korean woman in her early twenties, clear glowing skin with natural Korean beauty makeup, long straight black hair, fitted pink sleeveless mini dress with a flared skirt, standing straight with both hands resting lightly on her waist, balanced natural figure, soft smile looking into the camera, centered framing, pure white background, bright soft beauty lighting, photorealistic --ar 1:1 --style raw --stylize 100 --no text, logo, watermark, arrows, extreme thinness
+```
+
+전 · 후 대비로 만들 때: 미드저니로 둘을 따로 만들면 사람이 바뀐다. 위 결과 한 장을 포토샵 Liquify 로 허리 · 팔 라인만 살짝 줄인 판을 만들어 왼쪽 원본 · 오른쪽 보정, 가운데 흰 선 2px.
