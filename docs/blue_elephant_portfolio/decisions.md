@@ -67,3 +67,4 @@ JAJU 포트폴리오와는 별개 작업.
 - Resume 와 같은 꼴: 밝은 회색 · 옅은 큰 'Proposal.' 위 진한 제목 · 굵은 머리 + 이탤릭 회색 부제 · 왼쪽 세로 'P/ 02 | Proposal'.
 - 왼쪽 Home screen(Before · After 화면), 오른쪽 New icons(High Quality · Template · One-touch Body · Future Baby · My Emoticon) + Why 세 줄.
 - 확인 필요: Why 세 줄은 시안에서 읽은 의도(그림 기호 → 결과 사진 · 아래 트렌드 카드와 같은 사진 톤 · 배치 그대로). '나만의 이모티콘'은 Before 와 같은 그림이라 바뀐 아이콘인지 확인. 'Proposed to SNOW' 문구는 넣지 않음(제목 Proposal. 로 대신) — 원하면 부제로.
+- 12-04: 왼쪽 Before · After 강조 — 화면 키움(300 × 650), 'Before' · 'After' 를 굵은 머리로 화면 위에, Before 는 옅게, 바뀐 칸에 표시(Before 점선 · After 하늘색 실선 + 번호 1–5), 오른쪽 아이콘에도 같은 번호, 두 화면 사이 화살표.

@@ -33,30 +33,50 @@ def img(name):
     return f"file://{os.path.join(DIR, name + '.png')}"
 
 
+# 바뀐 칸: 원본 화면(371 × 804) 안의 아이콘 가운데 px — 아이콘 번호(ICONS 순서)와 짝
+CHANGED = [(322, 214), (231, 295), (140, 377), (231, 214), (322, 295)]   # 고화질 · 템플릿 · 체형보정 · 미래2세 · 이모티콘
+ACCENT = '#00B8E0'                                                      # SNOW 앱의 하늘색
+PW, PHH, PY = 300, 650, 384                                             # 화면 크기 · 위치
+PX = (190, 190 + PW + 74)
+
+
+def marks(x0, after):
+    k = PW / 371
+    o = ''
+    for n, (cx, cy) in enumerate(CHANGED, 1):
+        bx, by = x0 + (cx - 44) * k, PY + (cy - 30) * k
+        cls = 'mk on' if after else 'mk'
+        o += f"<div class='{cls}' style='left:{bx:.1f}px;top:{by:.1f}px;width:{88 * k:.1f}px;height:{76 * k:.1f}px'></div>"
+        if after:
+            o += f"<span class='num' style='left:{bx + 88 * k - 9:.1f}px;top:{by - 9:.1f}px'>{n}</span>"
+    return o
+
+
 def page():
     phones = ''
-    for i, (key, label) in enumerate((('before', 'Before'), ('after', 'After'))):
-        x = 190 + i * 320
-        phones += (f"<div class='ph' style='left:{x}px;top:404px'><img src='{img(key)}'></div>"
-                   f"<p class='cap' style='left:{x}px;top:{404 + 580 + 14}px'>{label}</p>")
+    for i, (key, label, sub) in enumerate((('before', 'Before', 'Generic glyphs'), ('after', 'After', 'Photo thumbnails'))):
+        x = PX[i]
+        phones += (f"<p class='h2' style='left:{x}px;top:300px'>{label}</p>"
+                   f"<p class='date' style='left:{x + 2}px;top:346px'>{sub}</p>"
+                   f"<div class='ph{' dim' if i == 0 else ''}' style='left:{x}px;top:{PY}px;width:{PW}px;height:{PHH}px'>"
+                   f"<img src='{img(key)}'></div>" + marks(x, i == 1))
+    phones += f"<p class='arrow' style='left:{PX[0] + PW + 14}px;top:{PY + PHH / 2 - 26}px'>→</p>"
     icons = ''
     for i, (key, en, ko) in enumerate(ICONS):
         r, c = divmod(i, 3)
         x, y = 975 + c * 190, 282 + r * 180
         icons += (f"<div class='ic' style='left:{x}px;top:{y}px'><img src='{img(key)}'></div>"
+                  f"<span class='num' style='left:{x + 112 - 11}px;top:{y - 11}px'>{i + 1}</span>"
                   f"<p class='ien' style='left:{x - 20}px;top:{y + 122}px'>{en}</p>"
                   f"<p class='iko' style='left:{x - 20}px;top:{y + 146}px'>{ko}</p>")
     pts = ''.join(f"<div class='pt' style='top:{752 + i * 82}px'><b>{n}</b><div><p class='pth'>{h}</p><p class='ptb'>{t}</p></div></div>"
                   for i, (n, h, t) in enumerate(POINTS))
     return f"""
 <p class='ghost'>Proposal.</p><p class='title'>Proposal.</p>
-<p class='sub'>Proposed to SNOW — Home screen icon redesign</p>
 <div class='side'><span>{PAGE}</span><i></i><span>Proposal</span></div>
-<p class='h2' style='left:190px;top:318px'>Home screen</p>
-<p class='date' style='left:192px;top:366px'>SNOW app &nbsp;|&nbsp; Before — After</p>
 {phones}
 <p class='h2' style='left:970px;top:160px'>New icons</p>
-<p class='date' style='left:972px;top:210px'>An icon set for the home grid</p>
+<p class='date' style='left:972px;top:210px'>An icon set for the home grid · 1–5 marked on the After screen</p>
 {icons}
 <p class='h2 s' style='left:970px;top:700px'>Why</p>
 {pts}"""
@@ -78,9 +98,12 @@ html{{zoom:{4 / 3}}}
 .side i{{width:12px;height:1px;background:#BDBDBD}}
 .h2{{font-size:36px;font-weight:700;color:{INK};line-height:1}}.h2.s{{font-size:28px}}
 .date{{font-size:14.5px;font-style:italic;color:{GREY}}}
-.ph{{width:268px;height:580px;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px #DDDDDD,0 18px 40px rgba(0,0,0,.08)}}
+.ph{{border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px #DDDDDD,0 18px 40px rgba(0,0,0,.08)}}
 .ph img{{width:100%;height:100%;display:block}}
-.cap{{font-size:20px;font-weight:700;color:{INK};letter-spacing:.2px}}
+.ph.dim{{opacity:.55;box-shadow:0 0 0 1px #DDDDDD}}
+.mk{{border:1.6px dashed #9A9A9A;border-radius:10px}}.mk.on{{border:2.4px solid {ACCENT};background:rgba(0,184,224,.08)}}
+.num{{width:22px;height:22px;border-radius:50%;background:{ACCENT};color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;font-family:Inst,sans-serif}}
+.arrow{{font-size:44px;color:#BDBDBD;line-height:1}}
 .ic{{width:112px;height:112px;border-radius:26px;overflow:hidden;box-shadow:0 0 0 1px #E2E2E2}}
 .ic img{{width:120px;height:120px;margin:-4px;display:block;object-fit:cover}}
 .ien{{width:152px;text-align:center;font-size:15px;color:#3A3A3A}}
