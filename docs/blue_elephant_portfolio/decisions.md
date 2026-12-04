@@ -60,3 +60,10 @@ JAJU 포트폴리오와는 별개 작업.
 - 참고 이미지(Nexus Logistics 소개 글, 다른 회사)의 꼴 — 낱말마다 첫 글자 대문자, 한 문단 — 로 디자인 회사 소개 글 세 안을 씀(A 권함: 건축 뿌리 · 짓는 사람의 정밀함 · 공간과 화면). 원문은 번역만 하고 쓰지 않음.
 - 11-17: 소개 글은 **A안**으로 결정 — "Tekton Designment Is A Thoughtful And Contemporary Design Studio With Roots In Architecture And A Practice In Visual Design, Shaping Every Frame With A Builder's Precision. We Are Dedicated To Crafting Clear And Imaginative Visuals For Brands Across Space And Screen, Ensuring Every Idea Is Built To Be Seen, Remembered And Lived In."
 - 11-17: 한 줄 문구('Nexus Logistics: Delivering With Radar-Like Precision Worldwide.' 꼴) 후보 — 권함 "Tekton Designment: Building Every Frame With A Builder's Precision." (A안의 'A Builder's Precision' 을 받음).
+
+## Resume 앞 쪽 — SNOW 앱 제안 (2026-12-04)
+사용자: Resume 앞에 둘 쪽 — 스노우 앱 홈 화면 변경 제안(Before · After · 새 아이콘 다섯, 'Proposed to SNOW')을 Resume 쪽과 무드가 맞게 고쳐 PDF 로.
+→ `snow/snow_page.pdf`(1920 × 1080 pt) · `.png` · `python3 tools/blue_elephant/snow_page.py`
+- Resume 와 같은 꼴: 밝은 회색 · 옅은 큰 'Proposal.' 위 진한 제목 · 굵은 머리 + 이탤릭 회색 부제 · 왼쪽 세로 'P/ 02 | Proposal'.
+- 왼쪽 Home screen(Before · After 화면), 오른쪽 New icons(High Quality · Template · One-touch Body · Future Baby · My Emoticon) + Why 세 줄.
+- 확인 필요: Why 세 줄은 시안에서 읽은 의도(그림 기호 → 결과 사진 · 아래 트렌드 카드와 같은 사진 톤 · 배치 그대로). '나만의 이모티콘'은 Before 와 같은 그림이라 바뀐 아이콘인지 확인. 'Proposed to SNOW' 문구는 넣지 않음(제목 Proposal. 로 대신) — 원하면 부제로.
