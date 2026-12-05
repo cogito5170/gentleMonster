@@ -1,4 +1,4 @@
-"""블루엘리펀트 포트폴리오 — SNOW 제안 2쪽: 앱을 켜자마자 뜨는 전면 광고 → 홈 상단 배너 (1920 × 1080 pt).
+"""블루엘리펀트 포트폴리오 — B612 제안 2쪽 (폴더 이름은 snow 그대로): 앱을 켜자마자 뜨는 전면 광고 → 홈 상단 배너 (1920 × 1080 pt).
 
   python3 tools/blue_elephant/snow_page2.py   ->  docs/blue_elephant_portfolio/snow/snow_page2.pdf · snow_page2.png
 
@@ -60,7 +60,7 @@ def phone(x, name, mark=None):
 
 def page():
     o = ["<p class='title'>Proposal 02.</p>",
-         "<p class='sub'>Proposed to SNOW — App launch ad</p>"]
+         "<p class='sub'>Proposed to B612 — App launch ad</p>"]
     for i, (label, sub, name, mark) in enumerate((('Before', 'Ad on launch · no skip for 5 s', 'launch_ad', 'skip'),
                                                   ('After', 'Ad as a top banner', 'home_banner', 'banner'))):
         x = PX[i]
@@ -133,7 +133,7 @@ def main():
     os.makedirs(TMP, exist_ok=True)
     h = os.path.join(TMP, 'snow_page2.html')
     with open(h, 'w', encoding='utf-8') as f:
-        f.write(f"<!doctype html><html lang=en><head><meta charset=utf-8><title>SNOW proposal 2</title><style>{CSS}</style></head>"
+        f.write(f"<!doctype html><html lang=en><head><meta charset=utf-8><title>B612 proposal 2</title><style>{CSS}</style></head>"
                 f"<body><div class='sheet'>{page()}</div></body></html>")
     subprocess.run(['node', PRINT, h, os.path.join(DIR, 'snow_page2.pdf'), os.path.join(TMP, 'snow_page2')], check=True)
     from PIL import Image
