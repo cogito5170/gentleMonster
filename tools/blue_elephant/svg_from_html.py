@@ -5,7 +5,7 @@
 - 좌표: 추출 목록의 mm 를 CSS px 로(96dpi) — HTML 쪽이 W × H px 이면 SVG 도 W × H px.
 - 글: 줄마다 <text>, 섞인 글꼴 · 색은 <tspan>. 기준선 = 글 상자 위 + 글꼴 ascent(글꼴 파일에서 잼). CSS scaleX(장평)는 transform 으로.
 - 왼쪽 끝 세로 글(writing-mode)은 아래에서 위로 읽도록 rotate(-90).
-- 사진: base64 로 SVG 안에 넣는다(파일 하나로 열림). 상자보다 크면 clipPath 로 자르고, 큰 화면(폭 200px 이상)은 둥근 모서리 18px.
+- 사진: base64 로 SVG 안에 넣는다(파일 하나로 열림) — 또는 linked=True 면 images/ 폴더에 두고 연결. 일러스트레이터는 xlink:href 만 읽는다. 상자보다 크면 clipPath 로 자르고, 큰 화면(폭 200px 이상)은 둥근 모서리 18px.
 - 글꼴 이름은 일러스트레이터에서 찾을 수 있는 이름으로: Instrument Sans · IBM Plex Mono · 한국어는 Pretendard.
 """
 import base64
@@ -21,6 +21,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, '../..'))
 FONTS = os.path.join(REPO, 'tools/p1_layout/fonts')
 PX = 25.4 / 96
+LINKED = None   # set() 이면 사진을 images/ 로 연결 (일러스트레이터는 xlink:href 만 읽는다)
 FONT_FILES = {('Inst', 400): 'InstrumentSans-Regular.ttf', ('Inst', 700): 'InstrumentSans-Bold.ttf', ('Mono', 400): 'IBMPlexMono-Regular.ttf'}
 KO_FILE = '/usr/share/fonts/truetype/wqy/wqy-zenhei.ttc'
 
@@ -88,14 +89,18 @@ def convert(items, W, H):
                 o.append(f'<polygon points="{pts}" fill="{c[0]}"/>')
         elif k == 'image':
             fr, im = px(it['frame']), px(it['img'])
-            data = base64.b64encode(open(it['src'], 'rb').read()).decode()
-            mime = 'image/png' if it['src'].lower().endswith('.png') else 'image/jpeg'
+            if LINKED:   # 사진을 옆 폴더(images/)에 두고 연결
+                href = 'images/' + os.path.basename(it['src'])
+                LINKED.add(it['src'])
+            else:        # 사진을 SVG 안에 넣음
+                mime = 'image/png' if it['src'].lower().endswith('.png') else 'image/jpeg'
+                href = f"data:{mime};base64,{base64.b64encode(open(it['src'], 'rb').read()).decode()}"
             n += 1
             rx = 18 if fr['w'] > 200 and fr['h'] > 400 else 0
             defs.append(f'<clipPath id="c{n}"><rect x="{fr["x"]:.2f}" y="{fr["y"]:.2f}" width="{fr["w"]:.2f}" height="{fr["h"]:.2f}" rx="{rx}"/></clipPath>')
             name = os.path.splitext(os.path.basename(it['src']))[0]
             o.append(f'<g id="{name}" clip-path="url(#c{n})" opacity="{it.get("opacity", 1):.3f}"><image x="{im["x"]:.2f}" y="{im["y"]:.2f}" '
-                     f'width="{im["w"]:.2f}" height="{im["h"]:.2f}" preserveAspectRatio="none" href="data:{mime};base64,{data}"/></g>')
+                     f'width="{im["w"]:.2f}" height="{im["h"]:.2f}" preserveAspectRatio="none" xlink:href="{href}"/></g>')
         elif k == 'text':
             b = px(it['box'])
             r0 = it['runs'][0]
@@ -125,11 +130,13 @@ def convert(items, W, H):
             hs = it.get('hscale', 1)
             tr = f' transform="translate({tx:.2f} 0) scale({hs:.3f} 1) translate({-tx:.2f} 0)"' if hs < .99 else ''
             o.append(f'<text x="{tx:.2f}" y="{base:.2f}" text-anchor="{anchor}"{tr} opacity="{op:.3f}">{spans}</text>')
-    return (f'<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" width="{W}px" height="{H}px" viewBox="0 0 {W} {H}">'
+    return (f'<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}px" height="{H}px" viewBox="0 0 {W} {H}">'
             f'<defs>{"".join(defs)}</defs>\n' + '\n'.join(o) + '\n</svg>\n')
 
 
-def main(html, out, W, H):
+def main(html, out, W, H, linked=False):
+    global LINKED
+    LINKED = {'_'} if linked else None
     items = out + '.items.json'
     subprocess.run(['node', os.path.join(REPO, 'tools/jaju_layout/html2idml_extract.mjs'), html, items], check=True)
     pg = json.load(open(items))[0]
@@ -139,6 +146,12 @@ def main(html, out, W, H):
         body = body.replace('</defs>\n', f'</defs>\n<rect id="BACKGROUND" x="0" y="0" width="{W}" height="{H}" fill="{bg[0]}"/>\n', 1)
     open(out, 'w', encoding='utf-8').write(body)
     os.remove(items)
+    if linked:
+        import shutil
+        d = os.path.join(os.path.dirname(out), 'images')
+        os.makedirs(d, exist_ok=True)
+        for src in LINKED - {'_'}:
+            shutil.copyfile(src, os.path.join(d, os.path.basename(src)))
     print('wrote', out)
 
 

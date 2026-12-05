@@ -24,6 +24,17 @@ def main():
                 f"<body><div class='sheet'>{sp.page()}</div></body></html>")
     svg = os.path.join(sp.DIR, 'snow_page.svg')
     svg_from_html.main(h, svg, sp.W, sp.H)
+    # 사진을 연결한 판: snow_page_linked/ (snow_page.svg + images/) 와 zip
+    import shutil, zipfile
+    ld = os.path.join(sp.DIR, 'snow_page_linked')
+    if os.path.isdir(ld):
+        shutil.rmtree(ld)
+    os.makedirs(ld)
+    svg_from_html.main(h, os.path.join(ld, 'snow_page.svg'), sp.W, sp.H, linked=True)
+    with zipfile.ZipFile(ld + '.zip', 'w', zipfile.ZIP_DEFLATED) as z:
+        for root, _, files in os.walk(ld):
+            for f in sorted(files):
+                z.write(os.path.join(root, f), os.path.relpath(os.path.join(root, f), sp.DIR))
     # 확인용 PDF — SVG 를 1920 × 1080 pt 쪽에 그대로
     body = open(svg, encoding='utf-8').read().split('?>', 1)[1]
     face = (f"@font-face{{font-family:'Instrument Sans';font-weight:400;src:url('file://{sp.FONTS}/InstrumentSans-Regular.ttf')}}"

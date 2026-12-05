@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920px" height="1080px" viewBox="0 0 1920 1080"><defs><clipPath id="c1"><rect x="208.00" y="410.00" width="258.00" height="560.00" rx="18"/></clipPath><clipPath id="c2"><rect x="538.00" y="410.00" width="258.00" height="560.00" rx="18"/></clipPath><clipPath id="c3"><rect x="970.00" y="410.00" width="104.00" height="104.00" rx="0"/></clipPath><clipPath id="c4"><rect x="1118.00" y="410.00" width="104.00" height="104.00" rx="0"/></clipPath><clipPath id="c5"><rect x="1266.00" y="410.00" width="104.00" height="104.00" rx="0"/></clipPath><clipPath id="c6"><rect x="1414.00" y="410.00" width="104.00" height="104.00" rx="0"/></clipPath><clipPath id="c7"><rect x="1562.00" y="410.00" width="104.00" height="104.00" rx="0"/></clipPath></defs>
+<rect id="BACKGROUND" x="0" y="0" width="1920" height="1080" fill="rgb(245,245,245)"/>
+<text x="176.00" y="205.96" text-anchor="start" transform="translate(176.00 0) scale(0.740 1) translate(-176.00 0)" opacity="1.000"><tspan font-family="Instrument Sans" font-size="168.00" font-weight="700" fill="rgb(228,228,228)">Proposal.</tspan></text>
+<text x="230.00" y="229.24" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="92.00" font-weight="700" fill="rgb(30,30,30)" letter-spacing="-1.00">Proposal.</tspan></text>
+<text x="234.00" y="276.55" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="15.00" font-weight="400" fill="rgb(107,107,107)" letter-spacing="0.30">Proposed to SNOW — SNOW app home screen</tspan></text>
+<text transform="translate(36.20 511.02) rotate(-90)" opacity="1.000"><tspan font-family="IBM Plex Mono" font-size="12.00" font-weight="400" fill="rgb(154,154,154)" letter-spacing="1.00">P/ 02</tspan></text>
+<rect x="26.00" y="523.02" width="12.00" height="1.00" rx="0" fill="rgb(189,189,189)" fill-opacity="1.000"  opacity="1.000"/>
+<text transform="translate(36.20 601.62) rotate(-90)" opacity="1.000"><tspan font-family="IBM Plex Mono" font-size="12.00" font-weight="400" fill="rgb(154,154,154)" letter-spacing="1.00">Proposal</tspan></text>
+<text x="208.00" y="360.92" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="36.00" font-weight="700" fill="rgb(30,30,30)">Before</tspan></text>
+<text x="210.00" y="390.06" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="14.50" font-weight="400" font-style="italic" fill="rgb(107,107,107)">Generic glyphs</tspan></text>
+<rect x="208.00" y="410.00" width="258.00" height="560.00" rx="18" fill="rgb(255,255,255)" fill-opacity="1.000"  opacity="0.550"/>
+<g id="before" clip-path="url(#c1)" opacity="0.550"><image x="208.00" y="410.00" width="258.00" height="560.00" preserveAspectRatio="none" xlink:href="images/before.png"/></g>
+<rect x="401.30" y="538.00" width="61.19" height="52.89" rx="10" fill="none" stroke="rgb(154,154,154)" stroke-width="1.00" stroke-dasharray="4 3" opacity="1.000"/>
+<rect x="338.00" y="594.30" width="61.19" height="52.89" rx="10" fill="none" stroke="rgb(154,154,154)" stroke-width="1.00" stroke-dasharray="4 3" opacity="1.000"/>
+<rect x="274.80" y="651.30" width="61.19" height="52.89" rx="10" fill="none" stroke="rgb(154,154,154)" stroke-width="1.00" stroke-dasharray="4 3" opacity="1.000"/>
+<rect x="338.00" y="538.00" width="61.19" height="52.89" rx="10" fill="none" stroke="rgb(154,154,154)" stroke-width="1.00" stroke-dasharray="4 3" opacity="1.000"/>
+<rect x="401.30" y="594.30" width="61.19" height="52.89" rx="10" fill="none" stroke="rgb(154,154,154)" stroke-width="1.00" stroke-dasharray="4 3" opacity="1.000"/>
+<text x="538.00" y="360.92" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="36.00" font-weight="700" fill="rgb(30,30,30)">After</tspan></text>
+<text x="540.00" y="390.06" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="14.50" font-weight="400" font-style="italic" fill="rgb(107,107,107)">Photo thumbnails</tspan></text>
+<rect x="538.00" y="410.00" width="258.00" height="560.00" rx="18" fill="rgb(255,255,255)" fill-opacity="1.000"  opacity="1.000"/>
+<g id="after" clip-path="url(#c2)" opacity="1.000"><image x="538.00" y="410.00" width="258.00" height="560.00" preserveAspectRatio="none" xlink:href="images/after.png"/></g>
+<rect x="731.30" y="538.00" width="61.19" height="52.89" rx="0" fill="rgb(0,184,224)" fill-opacity="0.080"  opacity="1.000"/>
+<rect x="731.30" y="538.00" width="61.19" height="52.89" rx="10" fill="none" stroke="rgb(0,184,224)" stroke-width="2.00" opacity="1.000"/>
+<ellipse cx="793.50" cy="539.00" rx="9.00" ry="9.00" fill="rgb(0,184,224)" fill-opacity="1.000" />
+<text x="791.47" y="542.68" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="10.50" font-weight="700" fill="rgb(255,255,255)">1</tspan></text>
+<rect x="668.00" y="594.30" width="61.19" height="52.89" rx="0" fill="rgb(0,184,224)" fill-opacity="0.080"  opacity="1.000"/>
+<rect x="668.00" y="594.30" width="61.19" height="52.89" rx="10" fill="none" stroke="rgb(0,184,224)" stroke-width="2.00" opacity="1.000"/>
+<ellipse cx="730.19" cy="595.30" rx="9.00" ry="9.00" fill="rgb(0,184,224)" fill-opacity="1.000" />
+<text x="727.22" y="598.98" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="10.50" font-weight="700" fill="rgb(255,255,255)">2</tspan></text>
+<rect x="604.80" y="651.30" width="61.19" height="52.89" rx="0" fill="rgb(0,184,224)" fill-opacity="0.080"  opacity="1.000"/>
+<rect x="604.80" y="651.30" width="61.19" height="52.89" rx="10" fill="none" stroke="rgb(0,184,224)" stroke-width="2.00" opacity="1.000"/>
+<ellipse cx="667.00" cy="652.30" rx="9.00" ry="9.00" fill="rgb(0,184,224)" fill-opacity="1.000" />
+<text x="663.94" y="655.98" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="10.50" font-weight="700" fill="rgb(255,255,255)">3</tspan></text>
+<rect x="668.00" y="538.00" width="61.19" height="52.89" rx="0" fill="rgb(0,184,224)" fill-opacity="0.080"  opacity="1.000"/>
+<rect x="668.00" y="538.00" width="61.19" height="52.89" rx="10" fill="none" stroke="rgb(0,184,224)" stroke-width="2.00" opacity="1.000"/>
+<ellipse cx="730.19" cy="539.00" rx="9.00" ry="9.00" fill="rgb(0,184,224)" fill-opacity="1.000" />
+<text x="726.92" y="542.68" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="10.50" font-weight="700" fill="rgb(255,255,255)">4</tspan></text>
+<rect x="731.30" y="594.30" width="61.19" height="52.89" rx="0" fill="rgb(0,184,224)" fill-opacity="0.080"  opacity="1.000"/>
+<rect x="731.30" y="594.30" width="61.19" height="52.89" rx="10" fill="none" stroke="rgb(0,184,224)" stroke-width="2.00" opacity="1.000"/>
+<ellipse cx="793.50" cy="595.30" rx="9.00" ry="9.00" fill="rgb(0,184,224)" fill-opacity="1.000" />
+<text x="790.42" y="598.98" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="10.50" font-weight="700" fill="rgb(255,255,255)">5</tspan></text>
+<text x="488.00" y="705.68" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="44.00" font-weight="400" fill="rgb(189,189,189)">→</tspan></text>
+<text x="970.00" y="360.92" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="36.00" font-weight="700" fill="rgb(30,30,30)">New icons</tspan></text>
+<text x="972.00" y="390.06" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="14.50" font-weight="400" font-style="italic" fill="rgb(107,107,107)">Five tiles, numbered as on the After screen</tspan></text>
+<g id="icon_hq_r" clip-path="url(#c3)" opacity="1.000"><image x="970.00" y="410.00" width="104.00" height="104.00" preserveAspectRatio="none" xlink:href="images/icon_hq_r.png"/></g>
+<ellipse cx="1073.00" cy="411.00" rx="11.00" ry="11.00" fill="rgb(0,184,224)" fill-opacity="1.000" />
+<text x="1070.69" y="415.14" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="12.00" font-weight="700" fill="rgb(255,255,255)">1</tspan></text>
+<text x="1022.00" y="542.55" text-anchor="middle" opacity="1.000"><tspan font-family="Instrument Sans" font-size="15.00" font-weight="400" fill="rgb(58,58,58)">High Quality</tspan></text>
+<text x="1022.00" y="563.04" text-anchor="middle" opacity="1.000"><tspan font-family="Pretendard" font-size="12.50" font-weight="400" fill="rgb(154,154,154)">고화질 모드</tspan></text>
+<g id="icon_template_r" clip-path="url(#c4)" opacity="1.000"><image x="1118.00" y="410.00" width="104.00" height="104.00" preserveAspectRatio="none" xlink:href="images/icon_template_r.png"/></g>
+<ellipse cx="1221.00" cy="411.00" rx="11.00" ry="11.00" fill="rgb(0,184,224)" fill-opacity="1.000" />
+<text x="1217.61" y="415.14" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="12.00" font-weight="700" fill="rgb(255,255,255)">2</tspan></text>
+<text x="1170.00" y="542.55" text-anchor="middle" opacity="1.000"><tspan font-family="Instrument Sans" font-size="15.00" font-weight="400" fill="rgb(58,58,58)">Template</tspan></text>
+<text x="1170.00" y="563.04" text-anchor="middle" opacity="1.000"><tspan font-family="Pretendard" font-size="12.50" font-weight="400" fill="rgb(154,154,154)">템플릿</tspan></text>
+<g id="icon_body_r" clip-path="url(#c5)" opacity="1.000"><image x="1266.00" y="410.00" width="104.00" height="104.00" preserveAspectRatio="none" xlink:href="images/icon_body_r.png"/></g>
+<ellipse cx="1369.00" cy="411.00" rx="11.00" ry="11.00" fill="rgb(0,184,224)" fill-opacity="1.000" />
+<text x="1365.50" y="415.14" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="12.00" font-weight="700" fill="rgb(255,255,255)">3</tspan></text>
+<text x="1318.00" y="542.55" text-anchor="middle" opacity="1.000"><tspan font-family="Instrument Sans" font-size="15.00" font-weight="400" fill="rgb(58,58,58)">One-touch Body</tspan></text>
+<text x="1318.00" y="563.04" text-anchor="middle" opacity="1.000"><tspan font-family="Pretendard" font-size="12.50" font-weight="400" fill="rgb(154,154,154)">원터치 체형보정</tspan></text>
+<g id="icon_baby_r" clip-path="url(#c6)" opacity="1.000"><image x="1414.00" y="410.00" width="104.00" height="104.00" preserveAspectRatio="none" xlink:href="images/icon_baby_r.png"/></g>
+<ellipse cx="1517.00" cy="411.00" rx="11.00" ry="11.00" fill="rgb(0,184,224)" fill-opacity="1.000" />
+<text x="1513.27" y="415.14" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="12.00" font-weight="700" fill="rgb(255,255,255)">4</tspan></text>
+<text x="1466.00" y="542.55" text-anchor="middle" opacity="1.000"><tspan font-family="Instrument Sans" font-size="15.00" font-weight="400" fill="rgb(58,58,58)">Future Baby</tspan></text>
+<text x="1466.00" y="563.04" text-anchor="middle" opacity="1.000"><tspan font-family="Pretendard" font-size="12.50" font-weight="400" fill="rgb(154,154,154)">미래2세 리턴즈</tspan></text>
+<g id="icon_emoji_r" clip-path="url(#c7)" opacity="1.000"><image x="1562.00" y="410.00" width="104.00" height="104.00" preserveAspectRatio="none" xlink:href="images/icon_emoji_r.png"/></g>
+<ellipse cx="1665.00" cy="411.00" rx="11.00" ry="11.00" fill="rgb(0,184,224)" fill-opacity="1.000" />
+<text x="1661.48" y="415.14" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="12.00" font-weight="700" fill="rgb(255,255,255)">5</tspan></text>
+<text x="1614.00" y="542.55" text-anchor="middle" opacity="1.000"><tspan font-family="Instrument Sans" font-size="15.00" font-weight="400" fill="rgb(58,58,58)">My Emoticon</tspan></text>
+<text x="1614.00" y="563.04" text-anchor="middle" opacity="1.000"><tspan font-family="Pretendard" font-size="12.50" font-weight="400" fill="rgb(154,154,154)">나만의 이모티콘</tspan></text>
+<text x="970.00" y="694.16" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="28.00" font-weight="700" fill="rgb(30,30,30)">Why</tspan></text>
+<text x="970.00" y="740.33" text-anchor="start" opacity="1.000"><tspan font-family="IBM Plex Mono" font-size="13.00" font-weight="400" fill="rgb(154,154,154)">01</tspan></text>
+<text x="1003.61" y="741.46" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="18.00" font-weight="700" fill="rgb(30,30,30)">From symbol to result</tspan></text>
+<text x="1003.61" y="766.55" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="15.00" font-weight="400" fill="rgb(107,107,107)">Generic glyphs become photo thumbnails, so each menu shows what it makes before the tap.</tspan></text>
+<text x="970.00" y="828.33" text-anchor="start" opacity="1.000"><tspan font-family="IBM Plex Mono" font-size="13.00" font-weight="400" fill="rgb(154,154,154)">02</tspan></text>
+<text x="1003.61" y="829.46" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="18.00" font-weight="700" fill="rgb(30,30,30)">One visual language</tspan></text>
+<text x="1003.61" y="854.55" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="15.00" font-weight="400" fill="rgb(107,107,107)">The grid now speaks in the same photographic tone as the trend cards below it.</tspan></text>
+<text x="970.00" y="916.33" text-anchor="start" opacity="1.000"><tspan font-family="IBM Plex Mono" font-size="13.00" font-weight="400" fill="rgb(154,154,154)">03</tspan></text>
+<text x="1003.61" y="917.46" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="18.00" font-weight="700" fill="rgb(30,30,30)">Same layout, less to learn</tspan></text>
+<text x="1003.61" y="942.55" text-anchor="start" opacity="1.000"><tspan font-family="Instrument Sans" font-size="15.00" font-weight="400" fill="rgb(107,107,107)">Grid, labels and order stay as they are — only the icons change.</tspan></text>
+<rect x="970.00" y="648.00" width="696.00" height="1.00" rx="0" fill="rgb(218,218,218)" fill-opacity="1.000"  opacity="1.000"/>
+</svg>
