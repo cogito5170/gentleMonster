@@ -70,3 +70,4 @@ JAJU 포트폴리오와는 별개 작업.
 - 12-04: 왼쪽 Before · After 강조 — 화면 키움(300 × 650), 'Before' · 'After' 를 굵은 머리로 화면 위에, Before 는 옅게, 바뀐 칸에 표시(Before 점선 · After 하늘색 실선 + 번호 1–5), 오른쪽 아이콘에도 같은 번호, 두 화면 사이 화살표.
 - 12-05: 레이아웃 정돈 — Resume 와 같은 두 단(x 208 · 970), 머리 줄 y 330 · 내용 윗선 y 410 · 아랫선 y 970 을 두 단이 함께 씀. 아이콘 다섯을 한 줄로, Why 위에 가는 선, 제목 아래 부제 'Proposed to SNOW — SNOW app home screen' 복원. (InDesign 요청은 사용자가 중단 → PDF 로)
 - 12-05: InDesign — `snow/indesign/snow_page.idml`(1920 × 1080 pt, 쪽 1) · `snow/snow_indesign.zip`(링크 · 글꼴 · 기준 PDF) · `python3 tools/blue_elephant/indd_snow.py`. 아이콘은 둥근 모서리를 투명 PNG(*_r.png)로 구워 PDF 와 같게. html2idml: 세로 회전 글 상자 · 사진 투명도 · PNG 링크 형식.
+- 12-05: 일러스트레이터 — `snow/snow_page.svg`(1920 × 1080 px, 층별 벡터 · 사진 base64 로 안에) · `snow/snow_page_ai.pdf`(SVG 그대로, 1920 × 1080 pt) · `python3 tools/blue_elephant/ai_snow.py`. 공통 도구 `svg_from_html.py`(HTML 쪽 → SVG).
