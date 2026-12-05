@@ -81,3 +81,4 @@ JAJU 포트폴리오와는 별개 작업.
 - 폼(사용자 완성 1쪽)에서 잰 자리 · 크기 그대로: 제목 90.4pt, Before/After 42.4pt, 화면 304 × 659 (x 107 · 496, y 344), 오른쪽 단 머리 39pt, 선 y 541, Why 33.4pt, 항목 21.4 / 17.9pt. Arial → 같은 폭 Liberation Sans.
 - 왼쪽: Before 전면 광고(건너뛰기 단추 점선), After 상단 배너 홈(배너 하늘색 실선 + 번호 1). 오른쪽 Launch flow: Before 광고 → 홈 / After 홈 + 배너, '1 screen before home → home first'.
 - Why: 01 Home comes first (Launch) · 02 No forced wait (5-second skip) · 03 The ad stays in view (Top banner) — 03 의 '한 번 눌러 열린다'는 해석, 확인 필요.
+- 12-05: 2쪽 제목을 'Proposal 02.' 로 (사용자). PDF · PNG · JPG 다시 냄.

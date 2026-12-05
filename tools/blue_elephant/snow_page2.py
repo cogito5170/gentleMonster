@@ -59,7 +59,7 @@ def phone(x, name, mark=None):
 
 
 def page():
-    o = ["<p class='title'>Proposal.</p>",
+    o = ["<p class='title'>Proposal 02.</p>",
          "<p class='sub'>Proposed to SNOW — App launch ad</p>"]
     for i, (label, sub, name, mark) in enumerate((('Before', 'Ad on launch · no skip for 5 s', 'launch_ad', 'skip'),
                                                   ('After', 'Ad as a top banner', 'home_banner', 'banner'))):
