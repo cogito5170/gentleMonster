@@ -68,3 +68,4 @@ JAJU 포트폴리오와는 별개 작업.
 - 왼쪽 Home screen(Before · After 화면), 오른쪽 New icons(High Quality · Template · One-touch Body · Future Baby · My Emoticon) + Why 세 줄.
 - 확인 필요: Why 세 줄은 시안에서 읽은 의도(그림 기호 → 결과 사진 · 아래 트렌드 카드와 같은 사진 톤 · 배치 그대로). '나만의 이모티콘'은 Before 와 같은 그림이라 바뀐 아이콘인지 확인. 'Proposed to SNOW' 문구는 넣지 않음(제목 Proposal. 로 대신) — 원하면 부제로.
 - 12-04: 왼쪽 Before · After 강조 — 화면 키움(300 × 650), 'Before' · 'After' 를 굵은 머리로 화면 위에, Before 는 옅게, 바뀐 칸에 표시(Before 점선 · After 하늘색 실선 + 번호 1–5), 오른쪽 아이콘에도 같은 번호, 두 화면 사이 화살표.
+- 12-05: 레이아웃 정돈 — Resume 와 같은 두 단(x 208 · 970), 머리 줄 y 330 · 내용 윗선 y 410 · 아랫선 y 970 을 두 단이 함께 씀. 아이콘 다섯을 한 줄로, Why 위에 가는 선, 제목 아래 부제 'Proposed to SNOW — SNOW app home screen' 복원. (InDesign 요청은 사용자가 중단 → PDF 로)

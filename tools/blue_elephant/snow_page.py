@@ -36,50 +36,51 @@ def img(name):
 # 바뀐 칸: 원본 화면(371 × 804) 안의 아이콘 가운데 px — 아이콘 번호(ICONS 순서)와 짝
 CHANGED = [(322, 214), (231, 295), (140, 377), (231, 214), (322, 295)]   # 고화질 · 템플릿 · 체형보정 · 미래2세 · 이모티콘
 ACCENT = '#00B8E0'                                                      # SNOW 앱의 하늘색
-PW, PHH, PY = 300, 650, 384                                             # 화면 크기 · 위치
-PX = (190, 190 + PW + 74)
+# 격자 (Resume 쪽과 같은 두 단): 왼쪽 단 x 208 · 오른쪽 단 x 970, 머리 줄 y 330 · 내용 윗선 y 410 · 아랫선 y 970
+LX, RX, HEAD, TOP, BOT = 208, 970, 330, 410, 970
+PHH = BOT - TOP                                                         # 화면 높이 560
+PW = round(PHH * 371 / 804)                                             # 화면 폭 258 (원본 비율)
+PX = (LX, LX + PW + 72)
+ICON, ISTEP = 104, 148                                                  # 아이콘 다섯을 한 줄로
 
 
 def marks(x0, after):
     k = PW / 371
     o = ''
     for n, (cx, cy) in enumerate(CHANGED, 1):
-        bx, by = x0 + (cx - 44) * k, PY + (cy - 30) * k
-        cls = 'mk on' if after else 'mk'
-        o += f"<div class='{cls}' style='left:{bx:.1f}px;top:{by:.1f}px;width:{88 * k:.1f}px;height:{76 * k:.1f}px'></div>"
+        bx, by = x0 + (cx - 44) * k, TOP + (cy - 30) * k
+        o += f"<div class='mk{' on' if after else ''}' style='left:{bx:.1f}px;top:{by:.1f}px;width:{88 * k:.1f}px;height:{76 * k:.1f}px'></div>"
         if after:
-            o += f"<span class='num' style='left:{bx + 88 * k - 9:.1f}px;top:{by - 9:.1f}px'>{n}</span>"
+            o += f"<span class='num sm' style='left:{bx + 88 * k - 8:.1f}px;top:{by - 8:.1f}px'>{n}</span>"
     return o
 
 
 def page():
-    phones = ''
+    o = ["<p class='ghost'>Proposal.</p><p class='title'>Proposal.</p>",
+         "<p class='sub'>Proposed to SNOW — SNOW app home screen</p>",
+         f"<div class='side'><span>{PAGE}</span><i></i><span>Proposal</span></div>"]
     for i, (key, label, sub) in enumerate((('before', 'Before', 'Generic glyphs'), ('after', 'After', 'Photo thumbnails'))):
         x = PX[i]
-        phones += (f"<p class='h2' style='left:{x}px;top:300px'>{label}</p>"
-                   f"<p class='date' style='left:{x + 2}px;top:346px'>{sub}</p>"
-                   f"<div class='ph{' dim' if i == 0 else ''}' style='left:{x}px;top:{PY}px;width:{PW}px;height:{PHH}px'>"
-                   f"<img src='{img(key)}'></div>" + marks(x, i == 1))
-    phones += f"<p class='arrow' style='left:{PX[0] + PW + 14}px;top:{PY + PHH / 2 - 26}px'>→</p>"
-    icons = ''
+        o += [f"<p class='h2' style='left:{x}px;top:{HEAD}px'>{label}</p>",
+              f"<p class='date' style='left:{x + 2}px;top:{HEAD + 46}px'>{sub}</p>",
+              f"<div class='ph{' dim' if i == 0 else ''}' style='left:{x}px;top:{TOP}px;width:{PW}px;height:{PHH}px'><img src='{img(key)}'></div>",
+              marks(x, i == 1)]
+    o.append(f"<p class='arrow' style='left:{PX[0] + PW + 22}px;top:{TOP + PHH / 2 - 22}px'>→</p>")
+    # 오른쪽 단 — New icons (머리 · 아이콘 줄은 왼쪽과 같은 높이)
+    o += [f"<p class='h2' style='left:{RX}px;top:{HEAD}px'>New icons</p>",
+          f"<p class='date' style='left:{RX + 2}px;top:{HEAD + 46}px'>Five tiles, numbered as on the After screen</p>"]
     for i, (key, en, ko) in enumerate(ICONS):
-        r, c = divmod(i, 3)
-        x, y = 975 + c * 190, 282 + r * 180
-        icons += (f"<div class='ic' style='left:{x}px;top:{y}px'><img src='{img(key)}'></div>"
-                  f"<span class='num' style='left:{x + 112 - 11}px;top:{y - 11}px'>{i + 1}</span>"
-                  f"<p class='ien' style='left:{x - 20}px;top:{y + 122}px'>{en}</p>"
-                  f"<p class='iko' style='left:{x - 20}px;top:{y + 146}px'>{ko}</p>")
-    pts = ''.join(f"<div class='pt' style='top:{752 + i * 82}px'><b>{n}</b><div><p class='pth'>{h}</p><p class='ptb'>{t}</p></div></div>"
-                  for i, (n, h, t) in enumerate(POINTS))
-    return f"""
-<p class='ghost'>Proposal.</p><p class='title'>Proposal.</p>
-<div class='side'><span>{PAGE}</span><i></i><span>Proposal</span></div>
-{phones}
-<p class='h2' style='left:970px;top:160px'>New icons</p>
-<p class='date' style='left:972px;top:210px'>An icon set for the home grid · 1–5 marked on the After screen</p>
-{icons}
-<p class='h2 s' style='left:970px;top:700px'>Why</p>
-{pts}"""
+        x = RX + i * ISTEP
+        o += [f"<div class='ic' style='left:{x}px;top:{TOP}px'><img src='{img(key)}'></div>",
+              f"<span class='num' style='left:{x + ICON - 12}px;top:{TOP - 10}px'>{i + 1}</span>",
+              f"<p class='ien' style='left:{x - 20}px;top:{TOP + ICON + 14}px'>{en}</p>",
+              f"<p class='iko' style='left:{x - 20}px;top:{TOP + ICON + 37}px'>{ko}</p>"]
+    # Why — 위는 아이콘 이름 아래, 마지막 줄 바닥은 화면 아랫선(BOT)에 맞춤
+    o.append(f"<p class='h2 s' style='left:{RX}px;top:{BOT - 300}px'>Why</p>")
+    for i, (n, h, t) in enumerate(POINTS):
+        o.append(f"<div class='pt' style='left:{RX}px;top:{BOT - 246 + i * 88}px'><b>{n}</b><div><p class='pth'>{h}</p><p class='ptb'>{t}</p></div></div>")
+    o.append(f"<div class='rule' style='left:{RX}px;top:{BOT - 322}px;width:{4 * ISTEP + ICON}px'></div>")
+    return ''.join(o)
 
 
 CSS = f"""
@@ -92,7 +93,7 @@ html{{zoom:{4 / 3}}}
 .sheet>*{{position:absolute;white-space:nowrap}}
 .ghost{{left:176px;top:62px;font-size:168px;font-weight:700;color:{LIGHT};transform:scaleX(.74);transform-origin:0 0;line-height:1}}
 .title{{left:230px;top:150px;font-size:92px;font-weight:700;color:{INK};letter-spacing:-1px;line-height:1}}
-.sub{{left:234px;top:262px;font-size:15px;color:{GREY};letter-spacing:.3px;display:none}}
+.sub{{left:234px;top:262px;font-size:15px;color:{GREY};letter-spacing:.3px}}
 .side{{left:24px;top:470px;width:16px;display:flex;flex-direction:column;align-items:center;gap:12px}}
 .side span{{writing-mode:vertical-rl;transform:rotate(180deg);font-family:Mono,monospace;font-size:12px;letter-spacing:1px;color:#9A9A9A}}
 .side i{{width:12px;height:1px;background:#BDBDBD}}
@@ -102,13 +103,15 @@ html{{zoom:{4 / 3}}}
 .ph img{{width:100%;height:100%;display:block}}
 .ph.dim{{opacity:.55;box-shadow:0 0 0 1px #DDDDDD}}
 .mk{{border:1.6px dashed #9A9A9A;border-radius:10px}}.mk.on{{border:2.4px solid {ACCENT};background:rgba(0,184,224,.08)}}
+.num.sm{{width:18px;height:18px;font-size:10.5px}}
 .num{{width:22px;height:22px;border-radius:50%;background:{ACCENT};color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;font-family:Inst,sans-serif}}
 .arrow{{font-size:44px;color:#BDBDBD;line-height:1}}
-.ic{{width:112px;height:112px;border-radius:26px;overflow:hidden;box-shadow:0 0 0 1px #E2E2E2}}
-.ic img{{width:120px;height:120px;margin:-4px;display:block;object-fit:cover}}
-.ien{{width:152px;text-align:center;font-size:15px;color:#3A3A3A}}
-.iko{{width:152px;text-align:center;font-size:12.5px;color:#9A9A9A;font-family:'WenQuanYi Zen Hei',sans-serif}}
-.pt{{left:970px;display:flex;gap:18px;white-space:normal;width:760px}}
+.ic{{width:104px;height:104px;border-radius:24px;overflow:hidden;box-shadow:0 0 0 1px #E2E2E2}}
+.ic img{{width:112px;height:112px;margin:-4px;display:block;object-fit:cover}}
+.ien{{width:144px;text-align:center;font-size:15px;color:#3A3A3A}}
+.iko{{width:144px;text-align:center;font-size:12.5px;color:#9A9A9A;font-family:'WenQuanYi Zen Hei',sans-serif}}
+.pt{{display:flex;gap:18px;white-space:normal;width:{4 * ISTEP + ICON}px}}
+.rule{{height:1px;background:#DADADA}}
 .pt b{{font-family:Mono,monospace;font-weight:400;font-size:13px;color:#9A9A9A;padding-top:3px}}
 .pth{{font-size:18px;font-weight:700;color:{INK};margin-bottom:6px}}
 .ptb{{font-size:15px;line-height:20px;color:{GREY}}}
