@@ -73,3 +73,4 @@ JAJU 포트폴리오와는 별개 작업.
 - 12-05: 일러스트레이터 — `snow/snow_page.svg`(1920 × 1080 px, 층별 벡터 · 사진 base64 로 안에) · `snow/snow_page_ai.pdf`(SVG 그대로, 1920 × 1080 pt) · `python3 tools/blue_elephant/ai_snow.py`. 공통 도구 `svg_from_html.py`(HTML 쪽 → SVG).
 - 12-05: 일러스트레이터에서 '이미지 누락' — SVG 의 href 를 xlink:href 로 바꿈(일러스트레이터는 xlink 만 읽음). 사진을 연결한 판 `snow/snow_page_linked/`(snow_page.svg + images/) · `snow_page_linked.zip` 도 만듦.
 - 12-05: Why 세 줄 한국어 판 — 01 기호가 아니라 결과를 보여 준다 · 02 하나의 시각 언어 · 03 배치는 그대로, 아이콘만 바꾼다.
+- 12-05: 사용자가 쓴 변경 이유(한국어) → 영어 판. 01 Icons 1–3: one visual language (사진과 기호가 섞여 잘 안 보임 → 모두 사진) · 02 Icon 4: a softer yellow (어린이에 맞는 노랑, 톤을 낮춰 튀지 않게) · 03 Icon 5: a lighter green (4번과 어울리게 밝은 초록).
