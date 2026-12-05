@@ -74,3 +74,10 @@ JAJU 포트폴리오와는 별개 작업.
 - 12-05: 일러스트레이터에서 '이미지 누락' — SVG 의 href 를 xlink:href 로 바꿈(일러스트레이터는 xlink 만 읽음). 사진을 연결한 판 `snow/snow_page_linked/`(snow_page.svg + images/) · `snow_page_linked.zip` 도 만듦.
 - 12-05: Why 세 줄 한국어 판 — 01 기호가 아니라 결과를 보여 준다 · 02 하나의 시각 언어 · 03 배치는 그대로, 아이콘만 바꾼다.
 - 12-05: 사용자가 쓴 변경 이유(한국어) → 영어 판. 01 Icons 1–3: one visual language (사진과 기호가 섞여 잘 안 보임 → 모두 사진) · 02 Icon 4: a softer yellow (어린이에 맞는 노랑, 톤을 낮춰 튀지 않게) · 03 Icon 5: a lighter green (4번과 어울리게 밝은 초록).
+
+## SNOW 제안 2쪽 — 실행 광고 → 홈 상단 배너 (2026-12-05)
+사용자: "(변경_제안.ai) 일러스트 파일이 완성된 폼이다. 제안 2페이지 — 어플을 실행하면 광고가 뜨고 홈 화면이 나온다. 켜자마자 광고가 나오는 것과 5초 동안 스킵을 못 하는 점이 불편 → 상단에 배너를 만들고 광고가 뜨게 수정. 완성된 폼에 맞추어 pdf."
+→ `snow/snow_page2.pdf`(1920 × 1080 pt) · `.png` · `python3 tools/blue_elephant/snow_page2.py` · 폼 원본 `snow/p2/form_page1.ai`, 화면 캡처 `snow/p2/*.jpg`
+- 폼(사용자 완성 1쪽)에서 잰 자리 · 크기 그대로: 제목 90.4pt, Before/After 42.4pt, 화면 304 × 659 (x 107 · 496, y 344), 오른쪽 단 머리 39pt, 선 y 541, Why 33.4pt, 항목 21.4 / 17.9pt. Arial → 같은 폭 Liberation Sans.
+- 왼쪽: Before 전면 광고(건너뛰기 단추 점선), After 상단 배너 홈(배너 하늘색 실선 + 번호 1). 오른쪽 Launch flow: Before 광고 → 홈 / After 홈 + 배너, '1 screen before home → home first'.
+- Why: 01 Home comes first (Launch) · 02 No forced wait (5-second skip) · 03 The ad stays in view (Top banner) — 03 의 '한 번 눌러 열린다'는 해석, 확인 필요.
