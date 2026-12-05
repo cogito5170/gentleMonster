@@ -183,6 +183,7 @@ class Doc:
             shutil.copyfile(src, os.path.join(self.links_dir, name))
         name = self.links[src]
         pw, ph = Image.open(src).size
+        fmt = '$ID/Portable Network Graphics (PNG)' if name.lower().endswith('.png') else '$ID/JPEG'
         im = it['img']
         k = im['w'] * MM / pw
         tr = (f'{-k:.6f} 0 0 {k:.6f} {(im["x"] + im["w"]) * MM:.4f} {im["y"] * MM:.4f}' if it.get('flip')
@@ -191,7 +192,8 @@ class Doc:
                 f'StrokeColor="Swatch/None" StrokeWeight="0" ItemTransform="{self.T}">{self.box(it["frame"])}'
                 f'<Image Self="{self.uid("i")}" ItemTransform="{tr}" Space="RGB" ActualPpi="72 72"><Properties><Profile type="string">$ID/Embedded</Profile>'
                 f'<GraphicBounds Left="0" Top="0" Right="{pw}" Bottom="{ph}"/></Properties>'
-                f'<Link Self="{self.uid("k")}" LinkResourceURI="file:Links/{q(name)}" LinkResourceFormat="$ID/JPEG" StoredState="Normal"/></Image></Rectangle>')
+                f'<Link Self="{self.uid("k")}" LinkResourceURI="file:Links/{q(name)}" LinkResourceFormat="{fmt}" StoredState="Normal"/></Image>'
+                f'{self.blend(it.get("opacity", 1))}</Rectangle>')
 
     def pstyle(self, font, style, size, lead, color, align, track):
         key = (font, style, round(size, 2), round(lead, 2), color, align, track)
@@ -255,9 +257,14 @@ class Doc:
         self.stories.append((sid, HDR + f'<idPkg:Story {NS}><Story Self="{sid}" AppliedTOCStyle="n" TrackChanges="false" StoryTitle="{q(name)}" AppliedNamedGrid="n">'
                              '<StoryPreference OpticalMarginAlignment="false" OpticalMarginSize="12" FrameType="TextFrameType" StoryOrientation="Horizontal" StoryDirection="LeftToRightDirection"/>'
                              f'<ParagraphStyleRange AppliedParagraphStyle="ParagraphStyle/{q(ps)}">{crs}</ParagraphStyleRange></Story></idPkg:Story>'))
+        tr, geo = self.T, self.box(dict(x=x, y=y, w=w, h=h))
+        if it.get('rot') == -90:  # 아래에서 위로 읽는 세로 글: it['vis'] = 돌린 뒤 보이는 상자(mm)
+            v = it['vis']
+            tr = f'0 -1 1 0 {v["x"] * MM - self.WP / 2:.4f} {(v["y"] + v["h"]) * MM - self.HP / 2:.4f}'
+            geo = self.box(dict(x=0, y=0, w=w, h=h))
         return (f'<TextFrame Self="{self.uid("t")}" Name="{q(name)}" ParentStory="{sid}" PreviousTextFrame="n" NextTextFrame="n" ContentType="TextType" '
-                f'ItemLayer="uL" FillColor="Swatch/None" StrokeColor="Swatch/None" StrokeWeight="0" ItemTransform="{self.T}">'
-                f'{self.box(dict(x=x, y=y, w=w, h=h))}<TextFramePreference TextColumnCount="1" VerticalJustification="TopAlign" '
+                f'ItemLayer="uL" FillColor="Swatch/None" StrokeColor="Swatch/None" StrokeWeight="0" ItemTransform="{tr}">'
+                f'{geo}<TextFramePreference TextColumnCount="1" VerticalJustification="TopAlign" '
                 f'FirstBaselineOffset="AscentOffset" AutoSizingType="Off" InsetSpacing="0 0 0 0"/>{self.blend(op)}</TextFrame>')
 
     def page(self, pg):

@@ -176,7 +176,8 @@ const data = await pg.evaluate(() => {
           x += (w - nw) / 2; y += (h - nh) / 2; w = nw; h = nh;
         }
         items.push({ kind: 'image', src: decodeURIComponent(el.src.replace('file://', '')), frame: mm(fr), img: mm({ left: x, top: y, width: w, height: h }),
-                     px: [el.naturalWidth, el.naturalHeight], flip: c.transform.startsWith('matrix(-1') });
+                     px: [el.naturalWidth, el.naturalHeight], flip: c.transform.startsWith('matrix(-1'),
+                     opacity: (() => { let o = 1; for (let e = el; e && !e.classList.contains('sheet'); e = e.parentElement) o *= +getComputedStyle(e).opacity; return o; })() });
         return;
       }
       if (el.tagName.toLowerCase() === 'svg') { visitSvg(el); return; }

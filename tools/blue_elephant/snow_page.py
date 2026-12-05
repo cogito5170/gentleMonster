@@ -29,6 +29,22 @@ POINTS = [('01', 'From symbol to result', 'Generic glyphs become photo thumbnail
           ('03', 'Same layout, less to learn', 'Grid, labels and order stay as they are — only the icons change.')]
 
 
+def rounded_icon(name, size=416, inset=4, radius=0.23):
+    """아이콘 잘라 낸 그림의 회색 모서리를 덜어 내고 둥근 모서리를 투명으로 구워 넣는다(PDF · InDesign 이 같게)."""
+    from PIL import Image, ImageDraw
+    src = os.path.join(DIR, name + '.png')
+    out = os.path.join(DIR, name + '_r.png')
+    im = Image.open(src).convert('RGB')
+    w, h = im.size
+    s = min(w, h) - 2 * inset
+    im = im.crop(((w - s) // 2, (h - s) // 2, (w - s) // 2 + s, (h - s) // 2 + s)).resize((size, size), Image.LANCZOS)
+    m = Image.new('L', (size * 4, size * 4), 0)
+    ImageDraw.Draw(m).rounded_rectangle((0, 0, size * 4 - 1, size * 4 - 1), radius=int(size * 4 * radius), fill=255)
+    im.putalpha(m.resize((size, size), Image.LANCZOS))
+    im.save(out)
+    return name + '_r'
+
+
 def img(name):
     return f"file://{os.path.join(DIR, name + '.png')}"
 
@@ -71,7 +87,7 @@ def page():
           f"<p class='date' style='left:{RX + 2}px;top:{HEAD + 46}px'>Five tiles, numbered as on the After screen</p>"]
     for i, (key, en, ko) in enumerate(ICONS):
         x = RX + i * ISTEP
-        o += [f"<div class='ic' style='left:{x}px;top:{TOP}px'><img src='{img(key)}'></div>",
+        o += [f"<div class='ic' style='left:{x}px;top:{TOP}px'><img src='{img(rounded_icon(key))}'></div>",
               f"<span class='num' style='left:{x + ICON - 12}px;top:{TOP - 10}px'>{i + 1}</span>",
               f"<p class='ien' style='left:{x - 20}px;top:{TOP + ICON + 14}px'>{en}</p>",
               f"<p class='iko' style='left:{x - 20}px;top:{TOP + ICON + 37}px'>{ko}</p>"]
@@ -106,8 +122,8 @@ html{{zoom:{4 / 3}}}
 .num.sm{{width:18px;height:18px;font-size:10.5px}}
 .num{{width:22px;height:22px;border-radius:50%;background:{ACCENT};color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;font-family:Inst,sans-serif}}
 .arrow{{font-size:44px;color:#BDBDBD;line-height:1}}
-.ic{{width:104px;height:104px;border-radius:24px;overflow:hidden;box-shadow:0 0 0 1px #E2E2E2}}
-.ic img{{width:112px;height:112px;margin:-4px;display:block;object-fit:cover}}
+.ic{{width:104px;height:104px}}
+.ic img{{width:104px;height:104px;display:block}}
 .ien{{width:144px;text-align:center;font-size:15px;color:#3A3A3A}}
 .iko{{width:144px;text-align:center;font-size:12.5px;color:#9A9A9A;font-family:'WenQuanYi Zen Hei',sans-serif}}
 .pt{{display:flex;gap:18px;white-space:normal;width:{4 * ISTEP + ICON}px}}
