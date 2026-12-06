@@ -2,7 +2,7 @@
   "question": "현재 시점 자신의 주변 (친구, 지인)이 가장 많이 이용하고 있는 카메라앱에 대해 소개해주시고 그 이유를 기재해주세요.",
   "limit": 1000,
   "subtitle_counted": false,
-  "status": "V1/V2/V3 presented, awaiting choice",
+  "status": "V1/V3 under review",
   "edits": [
     {
       "date": "2026-12-05",
@@ -140,6 +140,10 @@
           "len": 998
         }
       }
+    },
+    {
+      "date": "2026-12-06",
+      "step": "V2 deleted by user; V1/V3 strengths-weaknesses review requested"
     }
   ],
   "current": {
