@@ -39,7 +39,7 @@ WHY = [('01', 'Home comes first (Launch)',
        ('02', 'No forced wait (6-second skip)',
         'The full-screen ad could not be skipped for six seconds. As a banner at the top, it never blocks the screen or makes anyone wait.'),
        ('03', 'The ad stays in view (Top banner)',
-        'The same 18 Pro ad now sits at the top of home, the first thing seen on every visit, and opens with a single tap.')]
+        'The same 18 Pro ad now sits at the top of home, the first thing seen on every visit.')]
 
 
 def src(name):
