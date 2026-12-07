@@ -83,3 +83,4 @@ JAJU 포트폴리오와는 별개 작업.
 - Why: 01 Home comes first (Launch) · 02 No forced wait (5-second skip) · 03 The ad stays in view (Top banner) — 03 의 '한 번 눌러 열린다'는 해석, 확인 필요.
 - 12-05: 2쪽 제목을 'Proposal 02.' 로 (사용자). PDF · PNG · JPG 다시 냄.
 - 12-05: 사용자 정정 — 제안 대상 앱은 SNOW 가 아니라 **B612**. 2쪽 부제를 'Proposed to B612 — App launch ad' 로. 1쪽(사용자 .ai)의 'Proposed to SNOW — SNOW app home screen' 도 'Proposed to B612 — B612 app home screen' 으로 고쳐야 함(사용자 파일). 폴더 · 파일 이름(snow/)은 그대로 둠.
+- 12-07: 광고 스킵 대기 시간 5초 → 6초 (사용자) — 2쪽의 세 곳(Before 부제 · Launch flow 한국어 · Why 02) 모두.

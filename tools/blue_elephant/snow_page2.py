@@ -31,13 +31,13 @@ PX, PY, PW, PHH = (107, 496), 344, 304, 659        # 휴대폰 화면 자리 (�
 K = PW / 924                                       # 화면 캡처(924 × 2000) px → 쪽 pt
 
 STEPS = [  # 오른쪽 '실행 흐름' — (그림, 영어, 한국어, 표시)
-    ('Before', [('launch_ad', 'Full-screen ad', '5초 스킵 불가', 'mk'), ('home_before', 'Home', '홈', '')]),
+    ('Before', [('launch_ad', 'Full-screen ad', '6초 스킵 불가', 'mk'), ('home_before', 'Home', '홈', '')]),
     ('After', [('home_banner', 'Home + banner', '홈 + 상단 배너 광고', 'on')]),
 ]
 WHY = [('01', 'Home comes first (Launch)',
         'Opening the app no longer starts with a full-screen ad. The home screen comes first, so users reach what they came for straight away.'),
-       ('02', 'No forced wait (5-second skip)',
-        'The full-screen ad could not be skipped for five seconds. As a banner at the top, it never blocks the screen or makes anyone wait.'),
+       ('02', 'No forced wait (6-second skip)',
+        'The full-screen ad could not be skipped for six seconds. As a banner at the top, it never blocks the screen or makes anyone wait.'),
        ('03', 'The ad stays in view (Top banner)',
         'The same 18 Pro ad now sits at the top of home, the first thing seen on every visit, and opens with a single tap.')]
 
@@ -48,7 +48,7 @@ def src(name):
 
 def phone(x, name, mark=None):
     o = f"<div class='ph' style='left:{x}px;top:{PY}px;width:{PW}px;height:{PHH}px'><img src='{src(name)}'></div>"
-    if mark == 'skip':      # 전면 광고의 '4 건너뛰기' — 5초 동안 누를 수 없는 단추 (점선, 1쪽의 Before 표시와 같음)
+    if mark == 'skip':      # 전면 광고의 '4 건너뛰기' — 6초 동안 누를 수 없는 단추 (점선, 1쪽의 Before 표시와 같음)
         bx, by, bw, bh = x + 722 * K, PY + 128 * K, 182 * K, 66 * K
         o += f"<div class='mk' style='left:{bx - 4:.1f}px;top:{by - 4:.1f}px;width:{bw + 8:.1f}px;height:{bh + 8:.1f}px'></div>"
     if mark == 'banner':    # 홈 위의 배너 (하늘색 실선 + 번호, 1쪽의 After 표시와 같음)
@@ -61,7 +61,7 @@ def phone(x, name, mark=None):
 def page():
     o = ["<p class='title'>Proposal 02.</p>",
          "<p class='sub'>Proposed to B612 — App launch ad</p>"]
-    for i, (label, sub, name, mark) in enumerate((('Before', 'Ad on launch · no skip for 5 s', 'launch_ad', 'skip'),
+    for i, (label, sub, name, mark) in enumerate((('Before', 'Ad on launch · no skip for 6 s', 'launch_ad', 'skip'),
                                                   ('After', 'Ad as a top banner', 'home_banner', 'banner'))):
         x = PX[i]
         o += [f"<p class='h2' style='left:{x}px;top:242px'>{label}</p>",
