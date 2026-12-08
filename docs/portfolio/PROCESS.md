@@ -6,6 +6,7 @@
 - 작성 문법 G0~G8: `handoff/CMD-HJ3.result.json#writing_grammar`
 - 약점 유형 W1~W3·WG1~WG7: [weakness_cases/analysis.md](weakness_cases/analysis.md)
 - 사실 원천: [context_handoff.md](context_handoff.md), [cover_letter.md](cover_letter.md), [01_style.md](01_style.md)
+- 문항별 반복 수정 절차(스노우에서 정리, 크림에 적용): [PROCESS_naver_loop.md](PROCESS_naver_loop.md)
 
 ---
 
