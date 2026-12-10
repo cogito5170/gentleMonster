@@ -132,3 +132,16 @@ high fashion campaign portrait, Korean woman in her twenties with neat slicked b
 
 얼굴 · 이어컵이 좋은 한 장 (예: 위 줄 2번째, 아래 줄 2번째) → Editor → Vary Region 으로 머리 위 띠 부분만 선택 → 위 프롬프트 그대로. 띠만 다시 그려진다.
 꼬인 리본 모양은 단단한 밴드가 먼저 나온 뒤 Vary Region 으로 `a single gentle S curve on one side of the headband` 를 더해 한 단계씩.
+
+## 제품 컷 한 장만 첨부하는 판 (2026-12-10)
+
+첨부: 컨셉 헤드폰 제품 컷 (구리빛 링 · 남색 성운 판) → Image Prompt 칸 하나만. Style Reference · 다른 칸은 비운다.
+`--iw` 는 쓰지 않는다 (Image Prompt 칸에 이미지가 있으면 기본 가중치 1 이 자동 적용). 업로드한 이미지가 Image Prompt 칸 (스타일 참조 칸이 아님) 에 들어갔는지 확인.
+
+> 한국어 (확인용): 하이패션 캠페인 인물 사진, 깔끔하게 뒤로 넘긴 흑발의 20대 한국인 여성, 카메라를 정면으로 응시, 무표정, 날카로운 은색 그래픽 아이라이너, 은색 금속 질감 하이넥 상의, 귀에 착용한 조형적인 오버이어 헤드폰, 한쪽 귀에서 다른 쪽 귀까지 정수리 위를 넘어가는 끊김 없는 하나의 단단한 헤드밴드, 안쪽은 매트한 미드나잇 네이비 쿠션 아치 · 바깥쪽은 짙은 남색과 연기 같은 구리색 성운 무늬가 표면에 인쇄된 광택 밴드, 같은 성운 무늬의 둥근 광택 이어컵, 각 이어컵을 두르는 가는 구리빛 발광 링, 매트한 남색 가죽 쿠션, 헤드폰 전체가 하나의 단단한 제품, 머리 위 여백까지 헤드밴드 전체가 프레임 안에 보임, 새까만 배경, 강한 림 라이트, 높은 대비, 사실적인 사진 / 제외: 리본, 날리는 띠, 찢어진 비닐, 연기, 스카프, 목에 건 헤드폰, 끊어진 헤드밴드, 회색 배경, 선글라스, 글자, 로고, 워터마크
+
+```
+high fashion campaign portrait, Korean woman in her twenties with neat slicked back black hair, staring straight into the camera, neutral expression, sharp silver graphic eyeliner, metallic silver high neck top, wearing sculptural over ear headphones on her ears, one solid continuous headband arching over the top of her head from ear to ear, an inner matte midnight navy padded arch and an outer glossy band with a deep navy and smoky copper nebula pattern printed on its surface, round glossy ear cups with the same nebula pattern, a thin glowing copper light ring around each ear cup, matte navy leather cushions, the whole headphone is one solid product, the entire headband visible within the frame with space above her head, pitch black backdrop, strong rim light, high contrast, photorealistic --ar 3:4 --style raw --stylize 100 --no ribbon, floating strips, torn plastic, smoke, scarf, headphones around neck, broken headband, grey background, sunglasses, text, logo, watermark
+```
+
+조절: 사람 없이 헤드폰만 나오면 맨 앞에 `close up portrait of a woman,` 을 더한다. 회색 배경이 남으면 `pitch black backdrop` 을 문장 앞쪽 (인물 묘사 바로 뒤) 으로 옮긴다.
