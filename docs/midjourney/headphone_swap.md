@@ -61,3 +61,40 @@ fashion campaign portrait, Korean woman in her twenties with a sleek glossy blac
 | 빨간 머리 여성 | 뒤로 넘겨 붙인 구릿빛 빨간 머리의 20대 백인 여성 | Caucasian woman in her twenties with sleek slicked back copper red hair |
 
 선글라스를 빼려면 `black wraparound sunglasses,` 를 지우고 `eyes closed,` 를 넣는다.
+
+## 모델 분위기 바꾸기 (임의 판단, 2026-12-10)
+
+지금 컷의 분위기: 뒤돌아선 자세 · 선글라스로 눈을 가림 · 검은 재킷 · 차콜 배경 = 차갑고 거리를 두는 "갑옷" 같은 인상.
+제품은 은하 무늬 · 발광 링 = "소리 속 우주". 분위기를 바꿀 때 헤드폰 묘사는 그대로 둔다.
+
+첨부: 제품 컷 → Image Prompt `--iw 1.5`. 결과 컷은 Style Reference 에 넣지 않는다 (차가운 분위기가 되돌아옴). 제품 질감만 맞추고 싶으면 `--sw 80` 정도로 약하게.
+
+### 1안 (권장) 고요한 몰입 — 눈을 감고 소리에 잠긴 얼굴
+
+이유: 헤드폰은 듣는 제품이다. 감은 눈 · 살짝 든 턱 = 소리에 빠진 순간. 은하 무늬가 "머릿속 우주" 로 읽힌다. 차가움 → 평온.
+
+> 한국어 (확인용): 패션 캠페인 인물 사진, 부드럽게 풀어 내린 흑발 단발의 20대 한국인 여성, 정면에서 살짝 비낀 각도, 눈을 감고 턱을 조금 든 평온한 표정, 살짝 벌어진 입술, 맑고 촉촉한 피부와 옅은 메이크업, 아이보리 하이넥 니트, (헤드폰 묘사), 은은한 별빛 안개가 낀 깊은 남색 배경, 위에서 내려오는 부드러운 빛, 사실적인 사진 / 제외: 선글라스, 글자, 로고, 워터마크
+
+```
+fashion campaign portrait, Korean woman in her twenties with a soft loose black bob, slightly angled front view, eyes closed and chin slightly raised in a serene expression, lips gently parted, dewy skin with minimal makeup, ivory high neck knit top, wearing sculptural over ear headphones with a twisting ribbon headband rising above her head, glossy black ear cups and band with a monochrome galaxy pattern of white smoky wisps and tiny stars, a thin glowing warm white light ring around the ear cup, matte black leather cushions, deep navy backdrop with a faint starry haze, soft light falling from above, photorealistic --iw 1.5 --ar 3:4 --style raw --stylize 150 --no sunglasses, text, logo, watermark
+```
+
+### 2안 경쾌한 움직임 — 웃으며 돌아보는 순간
+
+이유: 제품을 일상 · 젊음 쪽으로. 머리카락이 날리는 움직임이 리본 헤드밴드의 곡선과 겹친다.
+
+> 한국어 (확인용): 패션 캠페인 인물 사진, 바람에 날리는 흑발 단발의 20대 한국인 여성, 어깨 너머로 돌아보며 옅게 웃음, 카메라를 바라봄, 오버사이즈 흰 셔츠, (헤드폰 묘사), 밝은 연회색 스튜디오 배경, 부드럽고 밝은 빛, 살짝 움직임이 있는 순간, 사실적인 사진 / 제외: 선글라스, 글자, 로고, 워터마크
+
+```
+fashion campaign portrait, Korean woman in her twenties with a black bob blowing in the wind, glancing back over her shoulder with a light smile, looking into the camera, oversized white shirt, wearing sculptural over ear headphones with a twisting ribbon headband rising above her head, glossy black ear cups and band with a monochrome galaxy pattern of white smoky wisps and tiny stars, a thin glowing warm white light ring around the ear cup, matte black leather cushions, bright light grey studio backdrop, soft bright light, a moment of gentle motion, photorealistic --iw 1.5 --ar 3:4 --style raw --stylize 150 --no sunglasses, text, logo, watermark
+```
+
+### 3안 강렬한 정면 — 카메라를 똑바로 보는 아방가르드
+
+이유: 눈을 가리던 선글라스를 벗기고 정면 응시로 긴장감을. 은색 메이크업 · 금속 상의가 발광 링과 이어진다.
+
+> 한국어 (확인용): 하이패션 캠페인 인물 사진, 젖은 듯 뒤로 넘긴 흑발의 20대 한국인 여성, 카메라를 정면으로 똑바로 응시, 무표정, 날카로운 은색 그래픽 아이라이너, 은색 금속 질감의 하이넥 상의, (헤드폰 묘사), 새까만 배경, 강한 림 라이트, 높은 대비, 사실적인 사진 / 제외: 선글라스, 글자, 로고, 워터마크
+
+```
+high fashion campaign portrait, Korean woman in her twenties with wet look slicked back black hair, staring straight into the camera, neutral expression, sharp silver graphic eyeliner, metallic silver high neck top, wearing sculptural over ear headphones with a twisting ribbon headband rising above her head, glossy black ear cups and band with a monochrome galaxy pattern of white smoky wisps and tiny stars, a thin glowing warm white light ring around the ear cup, matte black leather cushions, pitch black backdrop, strong rim light, high contrast, photorealistic --iw 1.5 --ar 3:4 --style raw --stylize 150 --no sunglasses, text, logo, watermark
+```
