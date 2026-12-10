@@ -1,5 +1,5 @@
 """TEKTON 소개 페이지 (Royal Fern 사례 배치): 왼쪽은 사용자의 휴대폰 화면 그대로,
-오른쪽 어두운 면에 소개문 A안. python3 tools/blue_elephant/tekton_intro.py
+오른쪽 어두운 면에 소개문 (제목 LIFESTYLE). python3 tools/blue_elephant/tekton_intro.py
 원본 intro_source.jpg 의 오른쪽 가이드선(x 904~907)과 위쪽 3px 앱 테두리는 덮는다.
 """
 import pathlib, subprocess
@@ -11,11 +11,10 @@ SPLIT = 904                 # 왼쪽(검정) / 오른쪽(어두운 갈색) 경�
 PANEL = '#1C1314'
 TX = SPLIT + 136            # 사례: 오른쪽 면 너비의 약 14% 안쪽
 
-P1 = ('TEKTON makes consoles for the moments people share at home. A laugh on the sofa, '
-      'a game between parent and child: every product is designed to bring a little joy '
-      'into everyday life.')
-P2 = ('This became the starting point for the website. My task was to create a warm, '
-      'minimal website for TEKTON that puts these everyday moments first and lets users '
+P1 = ('TEKTON sees play as part of a lifestyle, not just a pastime. Its consoles are designed '
+      'to fit naturally into life at home, from a laugh on the sofa to a game between parent and child.')
+P2 = ('This became the starting point for the website. My task was to create a warm, minimal '
+      'website for TEKTON that shows each product as part of everyday life and lets users '
       'explore the whole lineup with ease.')
 
 html = f'''<!doctype html><meta charset="utf-8"><style>
@@ -29,8 +28,8 @@ html,body{{margin:0}}
 .p{{position:absolute;left:{TX}px;width:690px;font-family:Inter;font-size:19.5px;
   line-height:1.38;letter-spacing:.005em}}
 </style><body><div class="sheet"><div class="left"></div><div class="right"></div>
-<div class="t" style="top:86px;font-size:64px;font-weight:400;letter-spacing:.02em">TEKTON</div>
-<div class="t" style="top:168px;font-size:33px;font-weight:400;letter-spacing:.02em">GAME CONSOLE &amp; CONTROLLER</div>
+<div class="t" style="top:86px;font-size:64px;font-weight:400;letter-spacing:.02em">LIFESTYLE</div>
+<div class="t" style="top:168px;font-size:33px;font-weight:400;letter-spacing:.02em">TEKTON GAME CONSOLE</div>
 <div class="t" style="top:240px;font-size:17px;font-weight:500;letter-spacing:.04em">WEBSITE DESIGN</div>
 <div class="t" style="top:267px;font-size:17px;font-weight:500;letter-spacing:.04em">ONLINE STORE</div>
 <div class="p" style="top:692px;color:#F4F1EA">{P1}</div>
