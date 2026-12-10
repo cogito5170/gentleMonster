@@ -145,3 +145,25 @@ high fashion campaign portrait, Korean woman in her twenties with neat slicked b
 ```
 
 조절: 사람 없이 헤드폰만 나오면 맨 앞에 `close up portrait of a woman,` 을 더한다. 회색 배경이 남으면 `pitch black backdrop` 을 문장 앞쪽 (인물 묘사 바로 뒤) 으로 옮긴다.
+
+## 마음에 든 결과 (주근깨 · 젖은 머리 · 은색 홀터넥) 고치기 (2026-12-10)
+
+그 컷의 실제 설정: `--chaos 10 --weird 13 --stylize 150`. chaos · weird 는 형태를 무작위로 흔든다 → 헤드밴드가 더 쉽게 깨진다. 이번엔 둘 다 뺀다.
+새로 생성하면 얼굴이 바뀌므로 이 이미지를 Editor 에서 고친다.
+
+### 1단계: 줌아웃 (상반신까지)
+
+Editor 에서 이 이미지를 열고 캔버스를 넓힌다 (이미지를 작게 줄여 둘레를 비우거나 Zoom Out 2x). 비율 3:4 유지. 프롬프트는 장면 전체:
+
+> 한국어 (확인용): 하이패션 캠페인 사진, 허리 위 상반신 미디엄 숏, 젖은 듯 뒤로 넘겨 어깨 아래로 흘러내리는 흑발의 20대 한국인 여성, 주근깨, 카메라 정면 응시, 무표정, 날카로운 은색 그래픽 아이라이너, 맨 어깨와 팔이 드러나는 은색 금속 질감 홀터넥 하이넥 상의, 귀에 착용한 오버이어 헤드폰, 정수리 위를 귀에서 귀까지 넘어가는 끊김 없는 하나의 단단한 검은 광택 헤드밴드, 둥근 검은 광택 이어컵에 가는 웜 화이트 발광 링, 매트한 검은 가죽 쿠션, 머리 위 여백, 새까만 배경, 강한 림 라이트, 높은 대비, 사실적인 사진 / 제외: 리본, 날리는 띠, 찢어진 비닐, 연기, 끊어진 헤드밴드, 선글라스, 글자, 로고, 워터마크
+
+```
+high fashion campaign photo, medium shot from the waist up, Korean woman in her twenties with wet look black hair slicked back and falling past her shoulders, freckles, staring straight into the camera, neutral expression, sharp silver graphic eyeliner, metallic silver halter high neck top with bare shoulders and arms, wearing over ear headphones on her ears, one solid continuous glossy black headband arching smoothly over the top of her head from ear to ear, round glossy black ear cups with a thin glowing warm white light ring, matte black leather cushions, space above her head, pitch black backdrop, strong rim light, high contrast, photorealistic --ar 3:4 --style raw --stylize 100 --no ribbon, floating strips, torn plastic, smoke, broken headband, sunglasses, text, logo, watermark
+```
+
+### 2단계: 헤드밴드만 다시 (Vary Region)
+
+줌아웃한 결과를 Editor 로 열고 정수리 위의 깨진 띠 부분만 선택 (이어컵 · 얼굴은 선택하지 않음). 위와 같은 프롬프트를 그대로 넣는다.
+한 번에 하려면: Editor 에서 캔버스를 넓히면서 깨진 띠를 지우개로 지우고 같은 프롬프트로 한 번에 제출.
+
+조절: 밴드가 또 깨지면 `--stylize 50`. 밴드가 너무 단순하면 그 뒤 Vary Region 으로 `subtle grey marble pattern printed on the headband surface` 를 더한다.
