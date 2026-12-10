@@ -88,3 +88,33 @@ high end brand campaign photo, father and young son sitting close together shoul
 
 홈페이지 히어로 (글자 자리): `--ar 1:1` → `--ar 16:9`, 앞에 `two subjects on the right third, empty beige space on the left,` 를 더한다.
 세럼 · 스포이트가 섞여 나오면 `--no` 에 `dropper, serum bottle` 을 더하고 `--sw 120` 으로 낮춘다.
+
+## 무드는 캠페인 컷, 구도 · 배경은 소파 컷 (2026-12-10)
+
+참고 1: 캠페인 무드 결과 (2:1, 웜 베이지 · 니트 · 잔잔한 미소). 참고 2: 소파 컷 (1:1, 거실 · 창 · 주방 · 선반).
+
+### A. Editor → Retexture (권장: 2의 구도 · 배경 배치가 고정됨)
+
+- 참고 2 를 Editor 로 열고 Retexture
+- 참고 1 → Style Reference 칸 (`--sw 200`)
+- 모양은 2 그대로, 빛 · 색 · 질감만 바뀐다. 셔츠 모양은 남고 색 · 재질만 니트 쪽으로 바뀔 수 있다.
+
+> 한국어 (확인용): 고급 브랜드 캠페인 사진, 베이지색 패브릭 소파에 나란히 앉아 비디오 게임을 하는 아빠와 어린 아들, 30대 백인 남성 (밝은 피부, 짧은 밝은 갈색 머리, 옅은 수염, 크림색 니트), 6살쯤 백인 남자아이 (밝은 피부, 웨이브 진 밝은 갈색 머리, 오트밀색 니트), 둘 다 검은 컨트롤러를 들고 카메라 왼쪽 밖의 화면을 보며 따뜻하게 미소, 뒤로 부드럽게 흐려진 거실 (왼쪽에 창, 오른쪽에 흰 주방 수납장과 나무 선반), 모든 것이 웜 베이지와 크림 톤, 부드럽게 퍼지는 따뜻한 빛, 강한 햇빛 없음, 낮은 대비, 골드 앰버 색감, 얕은 피사계 심도, 사실적인 사진 / 제외: 햇빛 번짐, 글자, 로고, 워터마크
+
+```
+high end brand campaign photo, father and young son sitting side by side on a beige fabric sofa playing video games, Caucasian man in his thirties with fair skin, short light brown hair and light stubble in a cream knit sweater, Caucasian boy about six years old with fair skin and wavy light brown hair in an oatmeal knit sweater, both holding black game controllers, soft warm smiles looking toward a screen off camera to the left, softly blurred living room behind them with a window on the left and white kitchen cabinets and wooden shelves on the right, everything in warm beige and cream tones, soft diffused warm light, no harsh sunlight, low contrast, golden amber color grade, shallow depth of field, photorealistic --sw 200 --style raw --stylize 150 --no sun flare, text, logo, watermark
+```
+
+### B. Imagine (전체를 새로, 구도는 2를 따라감)
+
+- 참고 2 → Image Prompt 칸 (`--iw 2`, 구도 · 배경)
+- 참고 1 → Style Reference 칸 (`--sw 200`, 무드)
+- 세럼 컷은 더 이상 넣지 않는다 (스포이트가 섞일 수 있음)
+
+> 한국어 (확인용): A 의 문장 + 허리 위 구도, 아빠는 왼쪽 · 아이는 오른쪽
+
+```
+high end brand campaign photo, father and young son sitting side by side on a beige fabric sofa playing video games, father on the left and boy on the right, waist up framing, Caucasian man in his thirties with fair skin, short light brown hair and light stubble in a cream knit sweater, Caucasian boy about six years old with fair skin and wavy light brown hair in an oatmeal knit sweater, both holding black game controllers, soft warm smiles looking toward a screen off camera to the left, softly blurred living room behind them with a window on the left and white kitchen cabinets and wooden shelves on the right, everything in warm beige and cream tones, soft diffused warm light, no harsh sunlight, low contrast, golden amber color grade, shallow depth of field, photorealistic --iw 2 --sw 200 --ar 1:1 --style raw --stylize 150 --no sun flare, text, logo, watermark
+```
+
+조절: 배경이 1 처럼 벽만 남으면 `--sw 120`. 거실이 다시 밝고 하얘지면 `--sw 300`. 홈페이지 가로 배너가 필요하면 1:1 결과를 Editor 에서 좌우로 넓힌다 (처음부터 `--ar 2:1` 이면 구도가 2와 달라짐).
