@@ -98,3 +98,37 @@ fashion campaign portrait, Korean woman in her twenties with a black bob blowing
 ```
 high fashion campaign portrait, Korean woman in her twenties with wet look slicked back black hair, staring straight into the camera, neutral expression, sharp silver graphic eyeliner, metallic silver high neck top, wearing sculptural over ear headphones with a twisting ribbon headband rising above her head, glossy black ear cups and band with a monochrome galaxy pattern of white smoky wisps and tiny stars, a thin glowing warm white light ring around the ear cup, matte black leather cushions, pitch black backdrop, strong rim light, high contrast, photorealistic --iw 1.5 --ar 3:4 --style raw --stylize 150 --no sunglasses, text, logo, watermark
 ```
+
+## 헤드밴드가 깨지는 문제 수정 (2026-12-10)
+
+결과 8장: 헤드밴드가 리본 · 비닐 조각처럼 머리 위로 날리고, 연기 덩어리가 붙고, 몇 장은 헤드폰이 목에 걸림. `--iw` 는 오류로 적용되지 않음.
+
+원인 (프롬프트 문구 → 결과):
+- `twisting ribbon headband rising above her head` → 말 그대로 "리본이 머리 위로 솟음". 8장 모두 띠가 위로 날림.
+- `white smoky wisps` → 무늬가 아니라 실제 연기 · 구름 덩어리로 그려짐 (밴드 위 · 머리 옆).
+- `wet look` 머리 → 젖은 머리카락 가닥과 밴드가 섞임.
+- 이어컵 위치를 안 적음 → 목에 걸린 헤드폰 (위 왼쪽 · 아래 왼쪽).
+- `--iw` 미적용 = 제품 이미지가 반영되지 않음 → 미드저니는 글만으로 모양을 추측.
+
+`--iw` 는 Image Prompt 칸에 이미지가 있을 때만 쓰는 값이다. 칸이 비어 있으면 오류가 나므로 뺀다. 아래는 글만으로 모양을 고정하는 판이다.
+
+### 헤드폰 묘사 블록 (1 · 2 · 3안 공통으로 교체)
+
+> 한국어 (확인용): 귀에 착용한 오버이어 헤드폰, 한쪽 귀에서 다른 쪽 귀까지 정수리 위를 매끈하게 넘어가는 끊김 없는 하나의 단단한 헤드밴드, 표면에 은은한 회색 대리석 무늬가 인쇄된 검은 광택 마감, 귀를 덮는 둥근 검은 광택 이어컵 두 개, 각 이어컵에 가는 웜 화이트 발광 링, 매트한 검은 가죽 쿠션, 헤드폰 전체가 깔끔한 좌우 대칭의 한 제품
+
+```
+wearing over ear headphones on her ears, one solid continuous headband arching smoothly over the top of her head from ear to ear, a single rigid band with a glossy black finish and a subtle grey marble pattern printed on its surface, two round glossy black ear cups covering her ears, each ear cup with a thin glowing warm white light ring, matte black leather cushions, the whole headphone is one clean symmetrical product
+```
+
+### 3안 수정판 (강렬한 정면)
+
+> 한국어 (확인용): 하이패션 캠페인 인물 사진, 깔끔하게 뒤로 넘긴 흑발의 20대 한국인 여성, 카메라를 정면으로 응시, 무표정, 날카로운 은색 그래픽 아이라이너, 은색 금속 질감 하이넥 상의, (헤드폰 묘사 블록), 머리 위 여백까지 헤드밴드 전체가 프레임 안에 보임, 새까만 배경, 강한 림 라이트, 높은 대비, 사실적인 사진 / 제외: 리본, 날리는 띠, 테이프 조각, 찢어진 비닐, 연기, 스카프, 목에 건 헤드폰, 끊어진 헤드밴드, 선글라스, 글자, 로고, 워터마크
+
+```
+high fashion campaign portrait, Korean woman in her twenties with neat slicked back black hair, staring straight into the camera, neutral expression, sharp silver graphic eyeliner, metallic silver high neck top, wearing over ear headphones on her ears, one solid continuous headband arching smoothly over the top of her head from ear to ear, a single rigid band with a glossy black finish and a subtle grey marble pattern printed on its surface, two round glossy black ear cups covering her ears, each ear cup with a thin glowing warm white light ring, matte black leather cushions, the whole headphone is one clean symmetrical product, the entire headband visible within the frame with space above her head, pitch black backdrop, strong rim light, high contrast, photorealistic --ar 3:4 --style raw --stylize 100 --no ribbon, floating strips, loose tape, torn plastic, smoke, scarf, headphones around neck, broken headband, sunglasses, text, logo, watermark
+```
+
+### 이미 나온 결과를 살리는 법
+
+얼굴 · 이어컵이 좋은 한 장 (예: 위 줄 2번째, 아래 줄 2번째) → Editor → Vary Region 으로 머리 위 띠 부분만 선택 → 위 프롬프트 그대로. 띠만 다시 그려진다.
+꼬인 리본 모양은 단단한 밴드가 먼저 나온 뒤 Vary Region 으로 `a single gentle S curve on one side of the headband` 를 더해 한 단계씩.
