@@ -32,3 +32,29 @@ candid lifestyle photo of a Korean family on a lazy Saturday afternoon, parents 
 - 서양 가족으로: `Korean family` → `Caucasian family`.
 - 페이지 비율: 가로 문서면 `--ar 16:9`, 세로 칸이면 `--ar 4:5`.
 - 필름 느낌이 과하면 `Kodak Portra 400, soft film grain` 을 지운다.
+
+## 서양권 모델 · 광고 판 (2026-12-15)
+
+기록 사진 → 광고로 바꾼 점: 빛 · 색을 정리 (크림 · 오트밀 · 연한 파랑), 어지러운 물건을 줄임, 한쪽에 문구 자리를 비움, 16:9.
+한국 생활 소품 (귤 · 방석 · 바닥 좌식) → 서양 거실 소품 (깊은 소파 · 팝콘 · 머그 · 울 담요).
+
+### 1안 (권장) 평일 저녁, 화면 빛 — 3대 가족
+
+> 한국어 (확인용): 생활 광고 사진, 평일 저녁 아늑한 거실에서 함께 비디오 게임을 하는 3대 백인 가족, 할머니 · 할아버지 · 엄마 · 아빠 · 어린 두 아이가 깊은 소파와 그 앞 러그에 모여 앉음, 모두 게임 컨트롤러를 들고 있음, 할머니는 몸을 기울이며 웃고, 작은 딸은 두 팔을 들고 환호, 아빠는 진 척 연기, TV 쪽에서 가족을 바라본 시점, 화면의 부드럽고 차가운 빛과 플로어 스탠드의 따뜻한 호박색 빛이 얼굴에 섞임, 크림 · 오트밀 · 차분한 파랑의 부드러운 니트와 실내복, 팝콘 그릇과 머그가 놓인 나무 커피 테이블, 울 담요, 정돈되고 차분한 집, 가족은 화면 오른쪽 2/3, 왼쪽은 문구를 위한 따뜻한 빈 벽, 얕은 피사계 심도, 풀프레임 카메라 35mm 렌즈, 사실적인 사진 / 제외: 글자, 로고, 워터마크, 어지러운 물건, 연출된 미소
+
+```
+lifestyle advertising photo, a Caucasian family of three generations playing a video game together in a cozy living room on a weekday evening, grandmother, grandfather, mother, father and two young children gathered on a deep sofa and the rug in front of it, everyone holding game controllers, the grandmother laughing as she leans into the game, the little girl cheering with her arms raised, the father pretending to be defeated, viewed from the TV toward the family, faces lit by the soft cool glow of the screen mixed with warm amber light from a floor lamp, soft knit sweaters and loungewear in cream, oatmeal and muted blue, a wooden coffee table with a bowl of popcorn and mugs, a wool throw blanket, tidy and calm home, the family placed on the right two thirds of the frame, a clean warm wall with empty space on the left for text, shallow depth of field, shot on a full frame camera with a 35mm lens, photorealistic --ar 16:9 --style raw --stylize 150 --no text, logo, watermark, clutter, posed smiles
+```
+
+### 2안 주말 오후, 위에서 내려다본 러그 — 4인 가족
+
+> 한국어 (확인용): 생활 광고 사진, 느긋한 토요일 오후의 백인 가족, 엄마 · 아빠 · 아들 · 딸이 밝은 북유럽풍 거실의 큰 크림색 러그 위에 함께 누워 비디오 게임을 함, 아들은 엎드려 컨트롤러를 쥐고, 딸은 아빠 배 위에 기대고, 엄마는 웃으며 아이의 머리를 쓰다듬음, 옆에 웅크린 골든 리트리버, 리넨 커튼으로 들어오는 부드러운 햇살, 밝은 오크 바닥, 크림 · 세이지 · 연한 파랑의 차분한 색, 위에서 똑바로 내려다본 시점, 가족은 화면 오른쪽 아래, 왼쪽 위는 문구를 위한 빈 러그, 사실적인 사진 / 제외: 글자, 로고, 워터마크, 어지러운 물건
+
+```
+lifestyle advertising photo, a Caucasian family on a slow Saturday afternoon, mother, father, son and daughter lying together on a large cream rug in a bright Scandinavian living room playing a video game, the son lying on his stomach holding a controller, the daughter leaning on her father's chest, the mother laughing and stroking the boy's hair, a golden retriever curled up beside them, soft sunlight through linen curtains, light oak floor, calm palette of cream, sage and soft blue, top down view from directly above, the family placed in the lower right of the frame, empty rug space in the upper left for text, photorealistic --ar 16:9 --style raw --stylize 150 --no text, logo, watermark, clutter
+```
+
+### 문구 (후보정에서 빈 자리에 얹기 — 미드저니는 철자를 못 씀)
+
+- Play Is Better Together. (놀이는 함께일 때 더 즐겁다)
+- Every Evening, Everyone In. (매일 저녁, 모두 함께)
