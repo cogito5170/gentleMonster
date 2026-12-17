@@ -361,3 +361,16 @@ Keep the photo exactly the same, the same two children, faces, poses, navy short
 ```
 
 조절: 밑단이 덮개를 가리면 `ends at the upper hip` → `ends just below the waistband`. 다시 넣어 입은 채로 나오면 `worn untucked` 앞에 `pulled out of the shorts and` 를 더한다.
+
+## 14차: 여자아이 주머니에서 손 빼기 (2026-12-17)
+
+현재: 티셔츠 빼 입기 완료. 여자아이 오른손 (화면 오른쪽) 이 티셔츠 밑 주머니에 들어가 있음.
+같은 편집 방식, 첨부 파일 칸에 현재 컷만, 스타일 칸 비움, chaos · weird 없음.
+
+> 한국어 (확인용): 사진은 그대로 유지, 같은 아이들 · 얼굴 · 자세 · 티셔츠 · 반바지 · 포켓 덮개 · 배경 · 낮빛. 여자아이의 오른손만 주머니에서 빼서, 팔이 몸 옆으로 편하게 내려오고 손은 손가락이 자연스럽게 살짝 굽은 채 허벅지 옆에 보임, 남자아이처럼 차분한 자세, 팔은 몸에서 조금 떨어져 반바지 옆의 포켓 덮개가 가려지지 않음 / 제외: 주머니에 넣은 손, 숨은 손, 주먹, 손가락 추가 · 누락, 뒤틀린 손
+
+```
+Keep the photo exactly the same, the same two children, faces, poses, t shirts, navy shorts, pocket flaps, background and daylight. Change only the girl's right hand, take it out of the pocket so her arm hangs relaxed at her side with the hand visible next to her thigh, fingers naturally and slightly curled, a calm pose like the boy's, the arm held slightly away from the body so the pocket flap on the side of her shorts stays visible --style raw --stylize 50 --no hand in pocket, hidden hand, fist, extra fingers, missing fingers, distorted hand
+```
+
+조절: 손가락이 어색하면 그 결과에서 손만 칠해 (영역 편집) `a small relaxed child's hand with five natural fingers` 로 다시. 팔이 덮개를 가리면 `slightly away from the body` → `a little further away from the body`.
