@@ -165,3 +165,20 @@ photo of two young Korean children standing on an asphalt path in a park at gold
 ```
 
 조절: 밑단이 무릎 위에서 멈추면 선택 범위를 무릎 아래 종아리 위쪽까지 넓힌다 (빈자리가 있어야 길게 그린다). 너무 길어 7부처럼 되면 `just below the knee` → `right at the knee`.
+
+## 6차: 여자아이 티셔츠 목둘레만 덜 파이게 (2026-12-17)
+
+현재: 여자아이 티셔츠 목둘레가 남자아이보다 넓고 깊게 파여 목 · 쇄골이 많이 보임. 나머지는 그대로 둔다.
+
+### 방법: Editor → Vary Region, 여자아이 목둘레만
+
+- 선택: 여자아이 목 아래쪽 ~ 가슴 윗부분 (지금 목둘레 선을 감싸고, 새 깃이 올라올 목 아래쪽 조금 포함). 턱 · 얼굴 · 머리카락 · 어깨선 · 기린 프린트는 선택하지 않는다 → 그대로 남는다.
+- 선택이 작을수록 다른 부분이 덜 바뀐다.
+
+> 한국어 (확인용): 해 질 녘 공원 아스팔트 길에 서 있는 어린 한국인 아이 둘의 사진, 둘 다 베이지색 기린 프린트 반팔 티셔츠, 여자아이 티셔츠는 남자아이와 같은 기본 라운드넥, 목둘레가 목 아래쪽에 가깝게 높이 붙어 목이 덜 드러남, 좁은 같은 색 시보리 깃, 쇄골이 보이지 않음, 짙은 남색 면 반바지, 따뜻한 햇빛, 사실적인 사진 / 제외: 깊게 파인 목, 넓은 목둘레, 보트넥, 브이넥, 드러난 쇄골, 오프숄더, 워터마크
+
+```
+photo of two young Korean children standing on an asphalt path in a park at golden hour, both in beige giraffe print short sleeve t shirts, the girl's t shirt has the same classic crew neck as the boy's, a high neckline sitting close to the base of her neck so less of the neck shows, a narrow ribbed collar band in a matching tone, collarbones not visible, deep navy cotton shorts, warm sunlight, photorealistic --style raw --stylize 50 --no scoop neck, wide neckline, boat neck, v neck, exposed collarbone, off shoulder, watermark
+```
+
+조절: 깃이 너무 올라와 목폴라처럼 되면 `a high neckline sitting close to the base of her neck` → `a regular crew neckline`. 목둘레가 그대로면 선택 범위를 목 아래쪽으로 조금 더 넓힌다.
