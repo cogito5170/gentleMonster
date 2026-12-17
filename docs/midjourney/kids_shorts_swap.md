@@ -321,3 +321,28 @@ Style Reference 를 못 붙이면 `--sw 100` 을 지운다.
 ### 확실한 대안 (포토샵)
 
 반바지 선택 → Camera Raw 에서 Clarity −10, Highlights −30, Texture +15 (반사광을 누르고 결을 살림). 형태 · 색은 그대로.
+
+## 12차: 결과가 원단 이미지만 나온 원인과 수정 (2026-12-17)
+
+결과: 아이 사진이 아니라 남색 원단 결만 꽉 찬 2:1 이미지 4장.
+
+### 원인 (스크린샷 설정 기준)
+
+1. 프롬프트가 원단만 묘사했다. 11차 프롬프트는 Editor 에서 반바지 영역만 칠했을 때 쓰는 용도였다. 영역 선택 없이 전체에 쓰면 "원단 사진" 을 그대로 만든다.
+2. 스타일 칸의 원단 조각이 `--sw 100` 으로 화면 전체를 원단으로 끌고 갔다.
+3. 설정에 `chaos 10 · weird 13` 이 계속 남아 있다 (이전 작업의 값). 형태를 흔든다.
+4. 화면 버전 표시는 v9, 입력창은 "무엇을 바꾸고 싶으신가요?" — 바꿀 내용을 문장으로 적는 편집 방식으로 보인다 (이 방식의 세부 동작은 확인하지 못함).
+
+### 수정
+
+- 스타일 칸의 원단 조각을 뺀다 (X). 첨부 파일 칸의 낮 컷은 그대로 둔다.
+- "매개변수 지우기" 로 chaos · weird 를 지운다.
+- 프롬프트는 "나머지는 그대로, 반바지 원단만 바꾼다" 를 문장으로.
+
+> 한국어 (확인용): 사진은 그대로 유지, 같은 아이들 · 얼굴 · 자세 · 티셔츠 · 배경 · 낮빛. 두 아이의 남색 반바지 원단만 광택 없는 면 트윌로 바꿈, 평평하고 빛을 반사하지 않는 표면, 고르고 촘촘한 결, 부드러운 잔주름 몇 개. 남색 색상 · 모양 · 고무 밴드 허리 · 스냅 단추 · 포켓 덮개는 그대로 / 제외: 광택, 새틴, 반들거림, 저지
+
+```
+Keep the photo exactly the same, the same two children, faces, poses, t shirts, background and daylight. Change only the fabric of both navy shorts to matte cotton woven twill with a flat non reflective surface, an even tight weave and a few soft natural creases, keeping the same navy color, shape, elastic waistband, snap button and pocket flaps --style raw --stylize 50 --no sheen, satin, glossy, shiny, jersey
+```
+
+아이들까지 바뀌면: 이 편집 방식 대신 Editor (영역 칠하기) 로 반바지만 칠하고 11차 프롬프트를 쓴다 (그때는 원단 조각을 스타일 칸에 넣어도 칠한 영역에만 적용된다). 그래도 안 되면 포토샵 Camera Raw (Clarity −10 · Highlights −30 · Texture +15).
