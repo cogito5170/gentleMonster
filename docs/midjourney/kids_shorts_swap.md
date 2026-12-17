@@ -374,3 +374,37 @@ Keep the photo exactly the same, the same two children, faces, poses, t shirts, 
 ```
 
 조절: 손가락이 어색하면 그 결과에서 손만 칠해 (영역 편집) `a small relaxed child's hand with five natural fingers` 로 다시. 팔이 덮개를 가리면 `slightly away from the body` → `a little further away from the body`.
+
+## 15차: 두 아이 얼굴을 다른 컷의 얼굴로 교체 (2026-12-17)
+
+바탕: 지금까지 고친 최종 컷 (낮 · 무광 면 · 티셔츠 빼 입기).
+얼굴 컷: 파란 벽 앞, 배낭 멘 남자아이 (짧은 흑발, 둥근 얼굴, 입 다문 미소) · 진회색 티셔츠 여자아이 (헝클어지게 묶은 긴 갈색 머리, 계란형 얼굴, 차분한 무표정).
+
+미드저니에는 얼굴만 정확히 옮기는 기능이 없다 (`--cref` · `--oref` 는 쓰지 않음, `--iw` 는 오류). 미드저니로는 "비슷한 얼굴" 까지다. 똑같아야 하면 B (Gemini) 나 C (포토샵).
+
+### A. 미드저니 편집 (비슷하게)
+
+첨부:
+- 첨부 파일 칸: 1) 최종 컷 (바꿀 바탕), 2) 얼굴 컷 — 두 장을 넣을 수 있을 때.
+- 스타일 칸은 비운다 (얼굴 컷을 넣으면 파란 벽 · 낮은 해 빛이 옮겨 온다).
+- 영역 편집을 쓸 수 있으면 두 아이의 얼굴 + 머리카락만 칠한다 (머리 모양도 닮음에 크게 작용). 머리는 그대로 두려면 얼굴만.
+
+> 한국어 (확인용): 사진은 그대로 유지, 같은 자세 · 옷 · 반바지 · 배경 · 낮빛. 두 아이의 얼굴만 두 번째 이미지의 아이들 얼굴로 바꿈. 남자아이: 짧고 곧은 흑발에 살짝 흐트러진 앞머리, 둥근 얼굴과 통통한 볼, 진한 갈색 눈, 입을 다문 옅은 미소, 밝은 황갈색 피부. 여자아이: 느슨하게 뒤로 묶고 잔머리가 날리는 긴 짙은 갈색 머리, 계란형 얼굴, 곧고 가는 눈썹, 아몬드형 눈, 차분한 무표정, 밝은 피부. 얼굴은 정오의 빛에 맞춤 / 제외: 다른 얼굴, 성인 얼굴, 과한 보정, 뒤틀린 얼굴
+
+```
+Keep the photo exactly the same, the same poses, clothes, shorts, background and midday light. Replace only the faces of the two children with the faces of the children in the second image. The boy has short straight black hair with a slightly messy fringe, a round face with full cheeks, dark brown eyes, a gentle closed mouth smile and light tan skin. The girl has long dark brown hair loosely tied back with wispy flyaway strands, an oval face, straight thin eyebrows, almond shaped eyes, a calm neutral expression and fair skin. Match the faces to the bright midday light --style raw --stylize 50 --no different face, adult face, heavy retouching, distorted face
+```
+
+### B. Gemini 얼굴 교체 (똑같이, 권장)
+
+두 이미지를 순서대로 첨부하고 아래를 입력 (Gemini 는 한국어 입력 가능).
+
+> 첫 번째 사진은 그대로 두고 두 아이의 얼굴만 두 번째 사진의 아이들 얼굴로 바꿔 주세요. 왼쪽 남자아이에는 두 번째 사진 왼쪽 남자아이의 얼굴과 머리 모양, 오른쪽 여자아이에는 두 번째 사진 오른쪽 여자아이의 얼굴과 머리 모양을 넣어 주세요. 자세, 옷, 반바지, 배경, 빛과 색감, 이미지 크기는 바꾸지 말고, 얼굴의 밝기와 색을 첫 번째 사진의 한낮 햇빛에 맞춰 주세요.
+
+### C. 포토샵 (손으로 정확히)
+
+1. 얼굴 컷에서 얼굴 (+ 머리) 을 올가미로 따서 최종 컷 위 레이어로.
+2. Ctrl+T 로 크기 · 각도를 원래 얼굴에 맞춤 (눈 · 입 위치 기준), 레이어 마스크로 가장자리를 부드럽게.
+3. 빛 맞추기: 얼굴 컷은 낮은 해의 따뜻한 빛 → Camera Raw 로 Temperature −10 정도, Match Color (Image › Adjustments) 로 원래 피부 톤에 맞춤.
+
+주의: 얼굴 컷이 실제 아이 사진이라면 보호자 동의 · 사용 권리를 확인한다 (생성 이미지끼리라면 해당 없음).
