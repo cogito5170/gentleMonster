@@ -228,3 +228,32 @@ photo of two young Korean children standing on an asphalt path in a park at gold
 2. 덮개를 Ctrl+J 로 복사 → 그 패스로 벡터 마스크 → 모서리 바깥이 잘림.
 3. 원래 레이어에서 잘려 나간 네 모서리만 선택 → Content-Aware Fill 로 바지 원단처럼 채움.
 4. 스티치가 모서리에서 끊기면 Brush 1px · 밝은 남색으로 곡선을 따라 점선만 이어 준다.
+
+## 9차: 모서리 둥글게 — 전혀 다른 이미지가 나온 원인과 재구성 (2026-12-17)
+
+결과: 덮개 · 밑단에 베이지색 테두리 (파이핑) 가 생김, 남자아이 목 시보리 색 · 티셔츠 프린트가 바뀜, 하늘 · 나무까지 전체 색이 주황 · 세피아로 바뀜.
+
+### 원인
+
+- 전체 색이 바뀌었다 = 이미지 전체가 다시 생성됨. Vary Region 이면 선택하지 않은 곳은 원본 픽셀 그대로다.
+  → "약하게 변형 / 강하게 변형" (Vary Subtle / Strong) 이나 리믹스로 돌렸거나, 선택 범위가 너무 컸을 가능성.
+- 베이지 테두리: `tonal stitching following the rounded edge` 의 "edge" 를 해 질 녘 빛 속에서 밝은 테두리로 그림. 테두리 색을 남색으로 못 박고, 파이핑 · 테두리를 `--no` 로 막아야 한다.
+- 프롬프트에 두 아이 · 티셔츠 · 공원을 다 적어서, 범위가 넓으면 그 부분까지 다시 그린다.
+
+### 재구성
+
+바탕: 모서리를 고치기 전 이미지 (7차 결과, 덮개가 직각인 컷). 이번 결과는 쓰지 않는다.
+
+1. 그 이미지를 열고 "편집 (Editor)" 으로 들어간다. "약하게 · 강하게 변형" 버튼은 쓰지 않는다 (전체 재생성).
+2. 지우개 (Erase) 로 덮개 네 개만 칠한다. 덮개보다 아주 조금만 넓게. 허리 · 단추 · 손 · 밑단 · 티셔츠는 칠하지 않는다.
+3. 프롬프트는 덮개 부분만 짧게 적는다 (아이 · 티셔츠 · 공원 묘사를 빼서 다른 곳을 건드릴 여지를 없앤다).
+
+> 한국어 (확인용): 해 질 녘 빛 속 아이의 짙은 남색 면 트윌 반바지 옆면, 반바지와 같은 남색 원단으로 된 작고 납작한 주머니 덮개, 네 모서리가 부드럽게 둥긂, 덮개 가장자리도 반바지와 같은 남색, 같은 색 스티치가 거의 보이지 않을 만큼 은은함, 대비색 테두리 없음, 다리에 평평하게 붙음, 사실적인 사진 / 제외: 대비색 파이핑, 베이지 테두리, 바이어스 테두리, 외곽선, 밝은 가장자리, 각진 모서리, 덮개 단추, 카고 주머니, 워터마크
+
+```
+the side of a child's deep navy cotton twill shorts in warm golden hour light, a small flat pocket flap made of the same navy fabric as the shorts, all four corners softly rounded, the flap edge is the same navy color as the shorts, subtle tonal stitching barely visible, no contrast trim, lying flat against the leg, photorealistic --style raw --stylize 50 --no contrast piping, beige trim, binding, outline, light colored edge, square corners, button on flap, cargo pocket, watermark
+```
+
+### 가장 확실한 방법
+
+수정이 여러 번 반복되며 미드저니가 계속 다른 곳을 건드리므로, 이 마지막 디테일은 8차의 포토샵 방법 (둥근 사각형 패스 → 벡터 마스크 → 잘린 모서리 Content-Aware Fill) 을 권한다. 다른 픽셀은 하나도 바뀌지 않는다.
