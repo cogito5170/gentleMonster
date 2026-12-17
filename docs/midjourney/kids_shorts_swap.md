@@ -182,3 +182,26 @@ photo of two young Korean children standing on an asphalt path in a park at gold
 ```
 
 조절: 깃이 너무 올라와 목폴라처럼 되면 `a high neckline sitting close to the base of her neck` → `a regular crew neckline`. 목둘레가 그대로면 선택 범위를 목 아래쪽으로 조금 더 넓힌다.
+
+## 7차: 두 아이 반바지 포켓 덮개만 작게 (2026-12-17)
+
+현재: 덮개가 넓고 두꺼워 카고 주머니처럼 보임 (특히 여자아이 오른쪽 다리). 나머지는 그대로.
+
+### 방법 A: Editor → Vary Region (덮개만)
+
+- 선택: 네 개의 덮개를 한 번에 (두 아이 · 양쪽 다리). 덮개보다 조금 넓게 원단까지 포함해야 줄어든 자리를 원단으로 채운다.
+- 선택하지 않음: 손 · 팔 (남자아이 덮개는 손 바로 옆), 허리 밴드, 밑단, 티셔츠.
+
+> 한국어 (확인용): 해 질 녘 공원 아스팔트 길에 서 있는 어린 한국인 아이 둘의 사진, 베이지 기린 프린트 티셔츠를 짙은 남색 면 트윌 반바지에 넣어 입음, 다리 옆 허벅지 중간에 작고 좁은 납작한 직사각형 덮개, 카고 주머니보다 훨씬 작음, 다리에 평평하게 붙어 있음, 주머니 몸통 없음, 단추 없음, 같은 색 스티치, 따뜻한 햇빛, 사실적인 사진 / 제외: 큰 덮개, 넓은 덮개, 카고 주머니, 덧댄 주머니, 입체 주머니, 덮개 단추, 워터마크
+
+```
+photo of two young Korean children standing on an asphalt path in a park at golden hour, beige giraffe print t shirts tucked into deep navy cotton twill shorts, on the side of each leg at mid thigh a small narrow flat rectangular flap, much smaller than a cargo pocket, lying flat against the leg, no pocket bag, no button, tonal stitching, warm sunlight, photorealistic --style raw --stylize 50 --no large flap, wide flap, cargo pocket, patch pocket, bellows pocket, button on flap, watermark
+```
+
+### 방법 B: 포토샵 (크기를 정확히, 다른 부분 변화 0)
+
+1. 덮개 하나를 올가미로 선택 → Ctrl+J → Ctrl+T 로 W · H 80~90%, 원래 자리 중심에 맞춤.
+2. 아래 원래 덮개 레이어에서 커진 테두리 부분을 선택 → Content-Aware Fill 로 원단처럼 채움.
+3. 네 개 모두 같은 비율로.
+
+권장: "다른 부분이 바뀌지 않게" 가 조건이면 B. A 는 선택 영역 안에서 원단 결 · 색이 조금 달라질 수 있다.
