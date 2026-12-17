@@ -146,3 +146,22 @@ photo of two young Korean children standing on an asphalt path in a park at gold
 ```
 
 `--no` 에 `text` 는 넣지 않는다 (기린 프린트 글자 보호).
+
+## 5차: 여자아이 반바지를 남자아이와 같게, 무릎이 가려지게 (2026-12-17)
+
+조건: 얼굴 · 상의 · 하의 스타일 그대로 (티셔츠는 넣어 입은 지금 상태 유지). 여자아이 반바지만 남자아이와 같은 길이 · 통 · 덮개 크기로, 무릎이 보이지 않게.
+
+현재: 여자아이 반바지가 더 짧고 (무릎이 다 보임) 통이 넓고 덮개가 크다. 남자아이 반바지는 무릎 바로 위까지.
+
+### 방법: Editor → Vary Region, 여자아이 반바지만
+
+- 선택: 여자아이 허리 밴드 바로 아래 ~ 무릎 아래 (밑단이 내려올 자리 포함). 허리 밴드 · 단추 · 주머니에 넣은 손 · 티셔츠 · 얼굴은 선택하지 않는다 → 그대로 남는다.
+- 남자아이 무릎도 보인다면 같은 프롬프트로 남자아이 밑단 주변만 한 번 더.
+
+> 한국어 (확인용): 해 질 녘 공원 아스팔트 길에 서 있는 어린 한국인 아이 둘의 사진, 왼쪽 남자아이 · 오른쪽 여자아이, 둘 다 베이지색 기린 프린트 티셔츠를 짙은 남색 면 트윌 반바지에 넣어 입음, 두 반바지는 같은 디자인 · 같은 길이, 밑단이 무릎 바로 아래까지 내려와 무릎이 완전히 가려지는 무릎 길이, 곧고 편한 통, 다리 옆에 주머니 몸통 · 단추 없이 박음질된 작고 납작한 직사각형 덮개, 여자아이는 한 손을 옆 주머니에 넣음, 흰 양말과 운동화, 따뜻한 햇빛, 사실적인 사진 / 제외: 보이는 무릎, 짧은 반바지, 넓게 퍼지는 통, 큰 덮개, 카고 주머니, 덮개 단추, 워터마크
+
+```
+photo of two young Korean children standing on an asphalt path in a park at golden hour, a boy on the left and a girl on the right, both in beige giraffe print t shirts tucked into deep navy cotton twill shorts, both shorts are the same design and the same length, knee length shorts with the hem falling just below the knee so the knees are fully covered, straight relaxed legs, a small flat rectangular flap stitched on the side of each leg with no pocket bag and no button, the girl has one hand tucked into the side pocket, white socks and sneakers, warm sunlight, photorealistic --style raw --stylize 50 --no visible knees, short shorts, wide flared shorts, large flap, cargo pocket, button on flap, watermark
+```
+
+조절: 밑단이 무릎 위에서 멈추면 선택 범위를 무릎 아래 종아리 위쪽까지 넓힌다 (빈자리가 있어야 길게 그린다). 너무 길어 7부처럼 되면 `just below the knee` → `right at the knee`.
