@@ -257,3 +257,38 @@ the side of a child's deep navy cotton twill shorts in warm golden hour light, a
 ### 가장 확실한 방법
 
 수정이 여러 번 반복되며 미드저니가 계속 다른 곳을 건드리므로, 이 마지막 디테일은 8차의 포토샵 방법 (둥근 사각형 패스 → 벡터 마스크 → 잘린 모서리 Content-Aware Fill) 을 권한다. 다른 픽셀은 하나도 바뀌지 않는다.
+
+## 10차: 시간대를 낮으로 (2026-12-17)
+
+현재: 해 질 녘 — 주황 · 세피아 색, 낮은 해, 땅에 길게 누운 그림자.
+
+시간대는 이미지 전체의 빛이다 → Vary Region 처럼 일부만 바꾸는 방법은 맞지 않는다 (아이들만 주황빛으로 남는다).
+
+### A. 포토샵 Camera Raw (권장: 얼굴 · 옷 · 디테일 변화 0)
+
+Filter › Camera Raw Filter. 시작 값:
+
+| 항목 | 값 | 이유 |
+|---|---|---|
+| Temperature | −20 ~ −30 | 주황 색온도 → 중립 |
+| Tint | −5 | 붉은 기 빼기 |
+| Exposure | +0.3 | 낮의 밝기 |
+| Highlights | −20 | 하늘 · 흰 신발이 날지 않게 |
+| Shadows | +30 | 낮의 열린 그림자 |
+| Vibrance | −10 | 해 질 녘 진한 채도 줄이기 |
+| HSL Orange Saturation | −20 | 피부 · 티셔츠의 주황 빼기 |
+| HSL Green Hue / Saturation | +10 / +10 | 낮의 맑은 초록 |
+
+한계: 길게 누운 그림자 (낮은 해) 는 남는다 → "늦은 오후 낮" 정도로 읽힌다. 땅 그림자는 Brush 마스크로 Shadows +40 정도 올려 옅게 할 수 있다.
+
+### B. 미드저니 Editor → Retexture (한낮의 짧은 그림자까지, 다만 세부가 조금 바뀔 수 있음)
+
+Retexture 는 구도 · 형태를 유지하고 빛 · 색 · 질감을 다시 그린다. 얼굴 · 프린트 · 덮개가 조금 달라질 수 있다. "약하게 · 강하게 변형" 은 쓰지 않는다.
+
+> 한국어 (확인용): 한낮 공원 아스팔트 길에 서 있는 어린 한국인 아이 둘의 사진, 왼쪽 남자아이 · 오른쪽 여자아이, 베이지 기린 프린트 티셔츠를 작은 납작한 덮개가 있는 짙은 남색 면 트윌 반바지에 넣어 입음, 흰 양말과 운동화, 머리 위에서 내리쬐는 밝고 맑은 낮빛, 발밑의 짧고 부드러운 그림자, 중립적인 화이트 밸런스, 실제 색, 싱그러운 초록 나무와 잔디, 옅은 파란 하늘, 사실적인 사진 / 제외: 골든 아워, 노을, 주황 색조, 따뜻한 색 번짐, 긴 그림자, 세피아, 워터마크
+
+```
+photo of two young Korean children standing on an asphalt path in a park at midday, a boy on the left and a girl on the right, beige giraffe print t shirts tucked into deep navy cotton twill shorts with small flat pocket flaps, white socks and sneakers, bright clear daylight from high overhead, short soft shadows under their feet, neutral white balance, true colors, fresh green trees and grass, pale blue sky, photorealistic --style raw --stylize 50 --no golden hour, sunset, orange tint, warm color cast, long shadows, sepia, watermark
+```
+
+긴 그림자가 그대로 남으면 Retexture 가 원본 형태를 따른 것이다 → 결과에서 땅 그림자 부분만 Vary Region 으로 `plain sunlit asphalt with short shadows under their feet` 를 넣어 다시.
