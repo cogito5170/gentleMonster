@@ -205,3 +205,26 @@ photo of two young Korean children standing on an asphalt path in a park at gold
 3. 네 개 모두 같은 비율로.
 
 권장: "다른 부분이 바뀌지 않게" 가 조건이면 B. A 는 선택 영역 안에서 원단 결 · 색이 조금 달라질 수 있다.
+
+## 8차: 포켓 덮개 모서리를 둥글게 (fillet, 2026-12-17)
+
+현재: 덮개 모서리가 직각. 다른 부분 · 허리 단추는 그대로.
+
+### 방법 A: Editor → Vary Region (덮개만)
+
+- 선택: 네 개의 덮개만, 덮개 테두리보다 조금 넓게. 허리 밴드 · 단추 · 손 · 팔 · 티셔츠는 선택하지 않는다 → 단추는 그대로 남는다.
+
+> 한국어 (확인용): 해 질 녘 공원 아스팔트 길에 서 있는 어린 한국인 아이 둘의 사진, 베이지 기린 프린트 티셔츠를 짙은 남색 면 트윌 반바지에 넣어 입음, 다리 옆 허벅지 중간에 작고 납작한 덮개, 네 모서리가 부드럽게 둥근 모양 (모서리 반경이 큼), 둥근 모서리를 따라 같은 색 스티치, 다리에 평평하게 붙음, 주머니 몸통 없음, 단추 없음, 따뜻한 햇빛, 사실적인 사진 / 제외: 각진 모서리, 날카로운 모서리, 큰 덮개, 카고 주머니, 덮개 단추, 워터마크
+
+```
+photo of two young Korean children standing on an asphalt path in a park at golden hour, beige giraffe print t shirts tucked into deep navy cotton twill shorts, on the side of each leg at mid thigh a small flat flap with softly rounded corners, a generous corner radius on all four corners, tonal stitching following the rounded edge, lying flat against the leg, no pocket bag, no button, warm sunlight, photorealistic --style raw --stylize 50 --no square corners, sharp corners, large flap, cargo pocket, button on flap, watermark
+```
+
+아래 두 모서리만 둥글게: `a generous corner radius on all four corners` → `the two bottom corners rounded, the top edge straight`.
+
+### 방법 B: 포토샵 (모양 정확히, 다른 부분 변화 0)
+
+1. 둥근 사각형 도구 (Path 모드) 로 덮개 크기에 맞춰 그리고, 모서리 반경을 덮개 높이의 1/3 정도로.
+2. 덮개를 Ctrl+J 로 복사 → 그 패스로 벡터 마스크 → 모서리 바깥이 잘림.
+3. 원래 레이어에서 잘려 나간 네 모서리만 선택 → Content-Aware Fill 로 바지 원단처럼 채움.
+4. 스티치가 모서리에서 끊기면 Brush 1px · 밝은 남색으로 곡선을 따라 점선만 이어 준다.
