@@ -72,3 +72,48 @@ photo of two young Korean children standing on an asphalt path in a park at gold
 - 결이 안 보이면: `visible fine diagonal weave` 앞에 `close woven brushed cotton,` 을 더한다.
 - 포켓이 다시 입체로 나오면: 선택 범위를 덮개 아래까지 넓히지 말고, 허리 밴드 ~ 밑단 안쪽만 선택.
 - 미드저니로 안 되면 (확실한 방법): 포토샵에서 반바지만 선택 → 면 트윌 질감 이미지를 Overlay 15~25% 로 얹고, Burn/Dodge 로 허리 · 가랑이 주름 그림자를 그린다. 모양 · 색은 그대로 두고 재질만 바뀐다.
+
+## 3차: 티셔츠 빼 입기 · 포켓 0.9배 · 단추 0.85배 · 남자아이 단추 (2026-12-17)
+
+현재 컷: 두 아이 모두 티셔츠를 넣어 입음, 면 반바지 재질 · 납작한 덮개는 맞음. 여자아이 단추가 큼, 남자아이 단추 없음.
+
+### 먼저 알아둘 것
+
+- 빼 입으면 티셔츠 밑단이 허리 밴드를 덮어 단추가 가려진다 → 티셔츠를 짧고 박시하게, 밑단이 허리 밴드 윗선에 걸쳐 단추가 살짝 보이게 적는다.
+- 미드저니는 0.9배 · 0.85배 같은 비율을 이해하지 못한다 ("small", "slightly smaller" 정도만). 정확한 비율이 필요하면 크기 조절은 포토샵이 확실하다.
+
+### 추천 순서
+
+| 단계 | 할 것 | 도구 |
+|---|---|---|
+| 1 | 티셔츠 빼 입기 + 남자아이 단추 + 여자아이 단추 작게 (같은 허리 영역) | 미드저니 Vary Region |
+| 2 | 포켓 덮개 작게 | 미드저니 Vary Region, 또는 포토샵 90% |
+| (대안) | 단추 85% · 덮개 90% 정확히 | 포토샵 Ctrl+T, 남은 틈은 Content-Aware Fill |
+
+### 1단계: 티셔츠 빼 입기 + 단추 (Vary Region)
+
+선택: 두 아이의 티셔츠 아랫부분 (배 아래) ~ 허리 밴드. 얼굴 · 팔은 선택하지 않는다. 여자아이 손이 걸치면 손 가장자리까지만.
+
+> 한국어 (확인용): 해 질 녘 공원 아스팔트 길에 서 있는 어린 한국인 아이 둘의 사진, 둘 다 베이지색 기린 프린트 티셔츠를 바지 밖으로 빼 입음, 티셔츠 밑단이 반바지 위에 느슨하고 고르게 내려옴, 짧고 박시한 핏이라 밑단이 허리 밴드 윗선에서 끝남, 둘 다 짙은 남색 면 트윌 반바지 (고무 밴드 허리), 남자아이 반바지 허리 가운데에 작은 은색 금속 스냅 단추, 여자아이 반바지에도 같은 작은 은색 스냅 단추, 단추는 작고 티셔츠 밑단 아래로 살짝 보임, 여자아이는 한 손을 옆 주머니에 넣음, 따뜻한 햇빛, 사실적인 사진 / 제외: 넣어 입은 티셔츠, 큰 단추, 단추 없음, 카고 주머니, 워터마크
+
+```
+photo of two young Korean children standing on an asphalt path in a park at golden hour, both wearing beige giraffe print t shirts worn untucked, the t shirt hem hangs loosely and evenly over the top of the shorts, short boxy fit with the hem ending right at the top of the waistband, both wearing deep navy cotton twill shorts with an elastic waistband, the boy's shorts have a small silver metal snap button at the center of the waistband, the girl's shorts have the same small silver snap button, the buttons are small and just visible below the t shirt hem, the girl has one hand tucked into the side pocket, warm sunlight, photorealistic --style raw --stylize 50 --no tucked in shirt, large button, missing button, cargo pocket, watermark
+```
+
+(`--no` 에 `text` 는 넣지 않는다. 티셔츠 기린 프린트의 글자까지 지워질 수 있다.)
+
+### 2단계: 포켓 덮개 작게 (Vary Region)
+
+선택: 두 아이 다리 옆의 덮개만 (덮개보다 조금 넓게).
+
+> 한국어 (확인용): 해 질 녘 공원에 서 있는 어린 한국인 아이 둘, 베이지 기린 티셔츠를 빼 입음, 짙은 남색 면 트윌 반바지, 다리 양옆에 주머니 몸통 없이 박음질된 작고 납작한 직사각형 덮개 (단추 없음), 덮개는 아담하고 조금 더 좁고 짧음, 원단과 같은 색 스티치, 따뜻한 햇빛, 사실적인 사진 / 제외: 큰 덮개, 카고 주머니, 덧댄 주머니, 덮개 단추, 워터마크
+
+```
+photo of two young Korean children standing in a park at golden hour, beige giraffe print t shirts worn untucked, deep navy cotton twill shorts, on the side of each leg a small flat rectangular flap stitched directly onto the fabric with no pocket bag and no button, the flap is compact, slightly narrower and shorter, tonal stitching, warm sunlight, photorealistic --style raw --stylize 50 --no large flap, cargo pocket, patch pocket, button on flap, watermark
+```
+
+### 포토샵으로 정확히 (대안)
+
+1. 덮개: 올가미로 덮개 선택 → 새 레이어로 복사 (Ctrl+J) → Ctrl+T 에서 W · H 90% → 원래 덮개 자리는 Content-Aware Fill 로 원단처럼 채운다.
+2. 여자아이 단추: 같은 방법으로 85%.
+3. 남자아이 단추: 여자아이 단추 레이어를 복제해 남자아이 허리 가운데로 옮기고, 햇빛 방향에 맞게 밝기만 조정.
