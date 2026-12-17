@@ -292,3 +292,32 @@ photo of two young Korean children standing on an asphalt path in a park at midd
 ```
 
 긴 그림자가 그대로 남으면 Retexture 가 원본 형태를 따른 것이다 → 결과에서 땅 그림자 부분만 Vary Region 으로 `plain sunlit asphalt with short shadows under their feet` 를 넣어 다시.
+
+## 11차: 낮 컷의 반바지를 광택 없는 면으로 (2026-12-17)
+
+현재 (낮 컷): 반바지 표면이 매끈한 저지처럼 살짝 반들거림. 제품 (2번) 은 광택 없는 면 직물, 결이 고르고 평평함.
+
+### 2번 제품 컷을 첨부할까 — 통째로는 넣지 않는다
+
+- Image Prompt 칸에 넣으면 내용 (펼쳐 놓은 반바지 모양 · 큰 덮개) 까지 끌려온다 → 1차 때 카고 포켓이 다시 생긴 원인.
+- 누끼 배경의 회색 체크무늬가 사진에 박혀 있어, Style Reference 로 넣어도 체크무늬 · 스튜디오 빛이 섞일 수 있다.
+- 그래서 원단만 잘라낸 조각 (`docs/midjourney/kids_shorts_fabric_swatch.jpg`, 제품 컷 다리 부분 330 px 정사각을 1024 px 로) 을 Style Reference 칸에만 넣는다 → 색 · 무광 질감만 전달된다. `--sw 100`.
+- Editor 에서 Style Reference 를 붙일 수 없으면 첨부 없이 글만으로.
+
+### 순서
+
+1. 낮 컷을 Editor 로 연다 ("약하게 · 강하게 변형" 은 쓰지 않음).
+2. 두 아이 반바지를 함께 선택. 허리 밴드 · 단추 · 덮개 · 손 · 티셔츠 · 다리는 선택하지 않는다 (원단 면만).
+3. 원단 조각 → Style Reference 칸. 아래 프롬프트.
+
+> 한국어 (확인용): 아이의 짙은 남색 반바지 원단, 광택 없는 면 직물, 매트하고 평평한 표면, 고르고 촘촘한 결, 반사광 없음, 부드러운 잔주름 몇 개, 밝은 낮빛, 사실적인 사진 / 제외: 광택, 새틴, 반들거림, 저지, 폴리에스터 광, 나일론, 스웨트 원단, 워터마크
+
+```
+deep navy blue children's shorts fabric, matte cotton woven twill, flat non reflective surface, even tight weave, no shine, a few soft natural creases, bright daylight, photorealistic --sw 100 --style raw --stylize 50 --no sheen, satin, glossy, shiny, jersey, polyester shine, nylon, sweatpants fabric, watermark
+```
+
+Style Reference 를 못 붙이면 `--sw 100` 을 지운다.
+
+### 확실한 대안 (포토샵)
+
+반바지 선택 → Camera Raw 에서 Clarity −10, Highlights −30, Texture +15 (반사광을 누르고 결을 살림). 형태 · 색은 그대로.
