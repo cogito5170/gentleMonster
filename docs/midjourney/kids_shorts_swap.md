@@ -117,3 +117,32 @@ photo of two young Korean children standing in a park at golden hour, beige gira
 1. 덮개: 올가미로 덮개 선택 → 새 레이어로 복사 (Ctrl+J) → Ctrl+T 에서 W · H 90% → 원래 덮개 자리는 Content-Aware Fill 로 원단처럼 채운다.
 2. 여자아이 단추: 같은 방법으로 85%.
 3. 남자아이 단추: 여자아이 단추 레이어를 복제해 남자아이 허리 가운데로 옮기고, 햇빛 방향에 맞게 밝기만 조정.
+
+## 4차: 티셔츠 빼 입기만 다시 (2026-12-17)
+
+3차 결과: 티셔츠가 여전히 넣어 입은 상태.
+
+### 안 바뀐 이유
+
+- 프롬프트가 서로 부딪혔다: "빼 입음" 과 함께 "밑단이 허리 밴드 윗선에서 끝남 · 단추가 밑단 아래로 보임" 을 적었다 → 허리 밴드가 다 보이는 그림 = 넣어 입은 모습과 같다.
+- 선택 범위가 티셔츠 안쪽뿐이면, 밑단이 내려올 자리 (반바지 윗부분) 를 미드저니가 그릴 수 없다.
+
+### 이번에 바꾼 것
+
+- 단추 · 허리 밴드 노출 요구를 뺀다. 빼 입으면 허리 밴드와 단추는 가려지는 것이 맞다.
+- 밑단 길이를 "엉덩이 높이, 허리 밴드를 완전히 덮음" 으로 적는다.
+- `--no` 에 넣어 입기 · 반만 넣기 · 보이는 허리 밴드를 넣는다.
+
+### 순서
+
+1. 현재 컷을 Editor 로 연다. 한 아이씩 한다.
+2. Vary Region 선택: 가슴 아래 ~ 반바지 위쪽 1/3 (허리 밴드 전체 + 밑단이 내려올 자리). 얼굴 · 다리는 선택하지 않는다. 여자아이는 주머니에 넣은 손목까지 포함.
+3. 그래도 넣어 입은 채로 나오면: 지우개 (Erase) 로 허리 밴드 부분을 지운 뒤 같은 프롬프트로 제출 → 그 자리를 새로 그릴 수밖에 없다.
+
+> 한국어 (확인용): 해 질 녘 공원 아스팔트 길에 서 있는 어린 한국인 아이 둘의 사진, 둘 다 베이지색 기린 프린트 반팔 티셔츠를 바지 밖으로 빼 입음 (넣어 입지 않음), 엉덩이 높이까지 오는 보통 길이의 편한 핏, 티셔츠 밑단이 곧고 느슨하게 내려와 반바지 허리 밴드를 완전히 덮음, 원단이 자연스럽게 늘어짐, 아래로 짙은 남색 면 반바지가 보임, 여자아이는 한 손을 옆 주머니에 넣고 티셔츠 밑단이 손목 위로 살짝 덮임, 따뜻한 햇빛, 사실적인 사진 / 제외: 넣어 입은 티셔츠, 반만 넣어 입기, 보이는 허리 밴드, 벨트, 크롭 티셔츠, 워터마크
+
+```
+photo of two young Korean children standing on an asphalt path in a park at golden hour, both wearing beige giraffe print short sleeve t shirts worn untucked and hanging outside the shorts, regular hip length relaxed fit, the straight t shirt hem falls loosely over the shorts and fully covers the waistband, the fabric hangs naturally, deep navy cotton shorts visible below the hem, the girl has one hand tucked into the side pocket with the t shirt hem resting lightly over her wrist, warm sunlight, photorealistic --style raw --stylize 50 --no tucked in shirt, half tuck, front tuck, visible waistband, belt, cropped t shirt, watermark
+```
+
+`--no` 에 `text` 는 넣지 않는다 (기린 프린트 글자 보호).
