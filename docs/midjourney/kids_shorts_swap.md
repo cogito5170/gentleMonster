@@ -346,3 +346,18 @@ Keep the photo exactly the same, the same two children, faces, poses, t shirts, 
 ```
 
 아이들까지 바뀌면: 이 편집 방식 대신 Editor (영역 칠하기) 로 반바지만 칠하고 11차 프롬프트를 쓴다 (그때는 원단 조각을 스타일 칸에 넣어도 칠한 영역에만 적용된다). 그래도 안 되면 포토샵 Camera Raw (Clarity −10 · Highlights −30 · Texture +15).
+
+## 13차: 티셔츠 빼 입기, 기장은 포켓 덮개 위까지 (2026-12-17)
+
+현재 (낮 · 무광 면 컷): 두 아이 모두 티셔츠를 넣어 입음. 허리 밴드 아래로 한 뼘쯤 내려온 허벅지 중간에 덮개가 있음.
+목표: 빼 입되, 밑단이 허리 밴드를 덮고 덮개보다 위에서 끝나게 (덮개가 다 보이게).
+
+12차와 같은 편집 방식 ("무엇을 바꾸고 싶으신가요?") 으로. 첨부 파일 칸에 현재 컷만, 스타일 칸은 비우고, 매개변수 지우기 (chaos · weird 없이).
+
+> 한국어 (확인용): 사진은 그대로 유지, 같은 아이들 · 얼굴 · 자세 · 반바지 · 포켓 덮개 · 배경 · 낮빛. 두 아이의 베이지 기린 티셔츠만 바지 밖으로 빼 입은 모습으로 바꿈, 밑단이 곧고 느슨하게 내려와 고무 밴드 허리를 덮음, 기장은 엉덩이 위쪽에서 끝나 반바지 옆의 포켓 덮개보다 확실히 위, 포켓 덮개는 완전히 보임. 기린 프린트 · 색 · 목둘레는 그대로 / 제외: 넣어 입은 티셔츠, 반만 넣기, 긴 티셔츠, 덮개를 가리는 밑단
+
+```
+Keep the photo exactly the same, the same two children, faces, poses, navy shorts, pocket flaps, background and daylight. Change only the beige giraffe t shirts so both are worn untucked, the straight hem hangs loosely over the shorts and covers the elastic waistband, the hem ends at the upper hip, clearly above the pocket flaps on the sides of the shorts, and the pocket flaps stay fully visible. Keep the giraffe print, color and neckline the same --style raw --stylize 50 --no tucked in shirt, half tuck, long t shirt, hem covering the pockets
+```
+
+조절: 밑단이 덮개를 가리면 `ends at the upper hip` → `ends just below the waistband`. 다시 넣어 입은 채로 나오면 `worn untucked` 앞에 `pulled out of the shorts and` 를 더한다.
