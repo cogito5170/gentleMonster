@@ -42,3 +42,33 @@ photo of two young Korean children standing on an asphalt path in a park at gold
 - 포켓이 또 입체로 나오면: `on the side of each leg ... flat against the leg` 를 지우고 `a thin flat tab sewn on each side seam at mid thigh` 로 바꾼다 (flap 이라는 말 자체를 뺀다). 그래도 나오면 덮개를 아예 빼고 생성한 뒤 Vary Region 으로 덮개 부분만 작게 다시.
 - 색이 여전히 검게 나오면: `deep navy blue` → `true navy blue, medium dark`. 또는 결과에서 포토샵으로 반바지만 선택해 밝기 · 색을 #11213C 쪽으로 맞춘다 (색 보정은 미드저니보다 확실).
 - 제품 디테일을 똑같이 보여야 하는 상세 페이지 · 광고라면: 미드저니는 비슷하게만 그린다. 2번 누끼를 각 아이 다리에 맞춰 포토샵에서 합성 (워프 · 그림자 · 햇빛 톤 맞춤) 하는 편이 확실하다.
+
+## 2차: 완성 컷의 반바지 재질만 면으로 (2026-12-17)
+
+완성 컷: 납작한 덮개 · 고무 밴드 · 스냅 단추 · 길이는 맞음. 재질이 스쿠버 · 네오프렌처럼 두껍고 매끈한 판 같음 (주름 없음, 모서리가 각짐). 색은 제품보다 약간 밝고 회색 기.
+
+### 추천: 완성 컷을 바탕으로 수정
+
+- 모양 (포켓 · 허리 · 길이) 은 이미 맞았다. 처음 (1 + 2번) 부터 다시 하면 카고 포켓 · 색 문제를 다시 넘어야 한다.
+- 바꿀 것은 원단 표면 하나 → 범위를 반바지로 좁혀 Vary Region 이 가장 작은 변경.
+- Retexture 는 이미지 전체 질감을 바꾼다 (아이 얼굴 · 티셔츠까지) → 쓰지 않는다.
+
+### 첨부 · 순서
+
+1. 완성 컷을 Editor 로 연다.
+2. 두 아이의 반바지를 함께 선택 (두 벌의 재질이 같게 나오도록). 티셔츠 밑단 · 손 · 다리는 선택하지 않는다.
+3. Editor 에서 참조를 붙일 수 있으면 2번 제품 컷 → Image Prompt 칸. 1번은 필요 없다. `--iw` 는 쓰지 않는다.
+4. 4장 중 포켓이 납작하게 유지된 것을 고른다. 한 아이만 깨지면 그 아이만 다시.
+
+> 한국어 (확인용): 해 질 녘 공원 아스팔트 길에 서 있는 어린 한국인 아이 둘의 사진, 둘 다 베이지색 기린 프린트 티셔츠, 둘 다 같은 짙은 남색 면 반바지, 부드러운 면 트윌 원단에 가는 사선 결이 보임, 무광, 허리 · 가랑이 · 다리 옆에 자연스러운 잔주름, 몸을 따라 부드럽게 접히고 늘어짐, 얇고 가벼운 원단 (두껍거나 빳빳하지 않음), 허리 전체 고무 밴드가 살짝 주름지며 모임, 가운데 은색 금속 스냅 단추 하나, 다리 양옆에 주머니 몸통 없이 박음질된 납작한 직사각형 덮개 (단추 없음), 여자아이는 한 손을 옆 주머니에 넣음, 따뜻한 햇빛, 사실적인 사진 / 제외: 네오프렌, 스쿠버 원단, 합성 광택, 빳빳한 원단, 매끈한 판, 카고 주머니, 덧댄 주머니, 덮개 단추, 허리 끈, 검은 반바지, 데님
+
+```
+photo of two young Korean children standing on an asphalt path in a park at golden hour, both in beige giraffe print t shirts, both wearing the same deep navy blue cotton shorts, soft cotton twill fabric with a visible fine diagonal weave, matte surface, natural small wrinkles at the waist, crotch and sides of the legs, the fabric folds and drapes softly with the body, lightweight and not stiff, a full elastic waistband gathered with soft ripples, a single silver metal snap button at the center, on the side of each leg a flat rectangular flap stitched directly onto the fabric with no pocket bag and no button, the girl has one hand tucked into the side pocket, warm sunlight, photorealistic --style raw --stylize 50 --no neoprene, scuba fabric, synthetic sheen, stiff fabric, smooth plastic surface, cargo pocket, patch pocket, button on flap, drawstring, black shorts, denim
+```
+
+### 조절
+
+- 주름이 과하면 (구겨진 느낌): `natural small wrinkles` → `a few soft creases`.
+- 결이 안 보이면: `visible fine diagonal weave` 앞에 `close woven brushed cotton,` 을 더한다.
+- 포켓이 다시 입체로 나오면: 선택 범위를 덮개 아래까지 넓히지 말고, 허리 밴드 ~ 밑단 안쪽만 선택.
+- 미드저니로 안 되면 (확실한 방법): 포토샵에서 반바지만 선택 → 면 트윌 질감 이미지를 Overlay 15~25% 로 얹고, Burn/Dodge 로 허리 · 가랑이 주름 그림자를 그린다. 모양 · 색은 그대로 두고 재질만 바뀐다.
